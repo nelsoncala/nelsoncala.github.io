@@ -1,0 +1,715 @@
+{
+  "_instrucciones": "Fuente única del CV. Al cambiar este archivo, GitHub Actions regenera index.html, portfolio.html y los 3 PDFs de downloads/. Texto con *asteriscos* sale en cursiva. Campos {en, es} = inglés / español.",
+
+  "meta": {
+    "updated": { "en": "December 2026", "es": "diciembre de 2026" }
+  },
+
+  "person": {
+    "name": "Nelson Cala-Moreno",
+    "degrees": { "en": "DVM · MSc · PhD", "es": "MVZ · MSc · PhD" },
+    "headline": {
+      "en": "Quantitative Genetics · Biostatistics · Genomics · Animal Science",
+      "es": "Genética Cuantitativa · Bioestadística · Genómica · Ciencia Animal"
+    },
+    "location": "Bucaramanga, Santander, Colombia",
+    "phone": "+57 316 308 5500"
+  },
+
+  "emails": [
+    { "address": "nelson.cala.contacto@gmail.com", "primary": true },
+    { "address": "nelson.cm@yahoo.com" },
+    { "address": "necamo4@yahoo.com" }
+  ],
+
+  "profiles": {
+    "orcid": "0000-0002-9439-7007",
+    "scholar_user": "KZ0R9xgAAAAJ",
+    "cvlac_cod_rh": "0001091085",
+    "linkedin": "nelson-cala-moreno",
+    "github": "nelsoncala",
+    "website": "nelsoncala.github.io"
+  },
+
+  "metrics": {
+    "citations": 56,
+    "h_index": 4,
+    "theses_supervised": "20+",
+    "projects_pi": "3+",
+    "_nota": "El número de publicaciones indexadas se calcula solo, contando las publicaciones con type = peer_reviewed."
+  },
+
+  "profile": {
+    "en": [
+      "Doctor of Veterinary Medicine and PhD in Animal Production and Health Sciences from the Universidad Nacional Autónoma de México (UNAM), with master's and doctoral training focused on genetics and biostatistics applied to animal sciences.",
+      "Experienced in university teaching, research and the supervision of academic work in genetics, molecular biology, quantitative genetics, genomics, biostatistics, experimental design and research methodology. Has participated in scientific projects on genetic characterisation, genomic analysis, estimation of genetic parameters, animal adaptation and health under tropical conditions.",
+      "Skilled in the analysis of complex biological data through mixed models, multivariate techniques, genome-wide association studies (GWAS) and advanced statistical tools. His academic work integrates the teaching of biological and genetic fundamentals with quantitative methodologies applied to veterinary research."
+    ],
+    "es": [
+      "Médico Veterinario Zootecnista y Doctor en Ciencias de la Producción y la Salud Animal por la Universidad Nacional Autónoma de México (UNAM), con formación de maestría y doctorado orientada a genética y bioestadística aplicada a las ciencias animales.",
+      "Cuenta con experiencia en docencia universitaria, investigación y dirección de trabajos académicos en áreas relacionadas con genética, biología molecular, genética cuantitativa, genómica, bioestadística, diseño experimental y metodología de la investigación. Ha participado en proyectos científicos enfocados en caracterización genética, análisis genómico, estimación de parámetros genéticos, adaptación animal y salud bajo condiciones tropicales.",
+      "Posee experiencia en análisis de datos biológicos complejos mediante modelos mixtos, técnicas multivariadas, estudios de asociación genómica (GWAS) y herramientas estadísticas avanzadas. Su actividad académica integra la enseñanza de fundamentos biológicos y genéticos con metodologías cuantitativas aplicadas a la investigación veterinaria."
+    ]
+  },
+
+  "education": [
+    {
+      "degree": { "en": "PhD in Animal Production and Health Sciences", "es": "Doctorado en Ciencias de la Producción y la Salud Animal" },
+      "short_degree": "PhD, Animal Production and Health Sciences",
+      "institution": { "en": "Universidad Nacional Autónoma de México (UNAM), Mexico City", "es": "Universidad Nacional Autónoma de México (UNAM), Ciudad de México" },
+      "short_institution": "Universidad Nacional Autónoma de México",
+      "year": 2021,
+      "indicator": { "en": "PhD — UNAM, Mexico", "es": "Doctorado — UNAM, México" },
+      "short_note": "Animal Genetics and Biostatistics. CONACYT scholarship holder.",
+      "bullets": {
+        "en": [
+          "Research line: Animal Genetics and Biostatistics.",
+          "CONACYT scholarship holder throughout the doctoral programme.",
+          "Doctoral thesis: *Estimation of genotype-by-environment interaction effects for body weight and survival at harvest in two genetic lines of Pacific white shrimp* Penaeus (Litopenaeus) vannamei.",
+          "Degree officially recognised in Colombia through Resolution No. 007447 of 5 May 2023, Ministry of National Education."
+        ],
+        "es": [
+          "Línea de investigación: Genética Animal y Bioestadística.",
+          "Becario CONACYT durante el desarrollo de los estudios doctorales.",
+          "Tesis doctoral: *Estimación de efectos de interacción genotipo por ambiente para peso corporal y supervivencia a la cosecha en dos líneas genéticas de camarón blanco del Pacífico* Penaeus (Litopenaeus) vannamei.",
+          "Título convalidado en Colombia mediante Resolución No. 007447 del 5 de mayo de 2023, Ministerio de Educación Nacional."
+        ]
+      }
+    },
+    {
+      "degree": { "en": "MSc in Animal Production and Health Sciences", "es": "Maestría en Ciencias de la Producción y la Salud Animal" },
+      "short_degree": "MSc, Animal Production and Health Sciences",
+      "institution": { "en": "Universidad Nacional Autónoma de México (UNAM), Mexico City", "es": "Universidad Nacional Autónoma de México (UNAM), Ciudad de México" },
+      "short_institution": "Universidad Nacional Autónoma de México",
+      "year": 2014,
+      "indicator": { "en": "MSc — UNAM, Mexico", "es": "Maestría — UNAM, México" },
+      "short_note": "Animal Genetics and Biostatistics. CONACYT scholarship holder.",
+      "bullets": {
+        "en": [
+          "Research line: Animal Genetics and Biostatistics.",
+          "CONACYT scholarship holder throughout the master's programme.",
+          "Master's thesis: *Evolution of genetic variability for body weight at commercial age in a selected population of Pacific white shrimp* Penaeus (Litopenaeus) vannamei.",
+          "Degree officially recognised in Colombia through Resolution No. 015387 of 25 August 2020, Ministry of National Education."
+        ],
+        "es": [
+          "Línea de investigación: Genética Animal y Bioestadística.",
+          "Becario CONACYT durante el desarrollo de los estudios de maestría.",
+          "Tesis de maestría: *Evolución de la variabilidad genética para peso corporal a edad comercial en una población seleccionada de camarón blanco del Pacífico* Penaeus (Litopenaeus) vannamei.",
+          "Título convalidado en Colombia mediante Resolución No. 015387 del 25 de agosto de 2020, Ministerio de Educación Nacional."
+        ]
+      }
+    },
+    {
+      "degree": { "en": "Doctor of Veterinary Medicine (DVM)", "es": "Médico Veterinario Zootecnista" },
+      "short_degree": "Doctor of Veterinary Medicine (DVM)",
+      "institution": { "en": "Universidad Cooperativa de Colombia (UCC), Bucaramanga", "es": "Universidad Cooperativa de Colombia (UCC), Bucaramanga" },
+      "short_institution": "Universidad Cooperativa de Colombia",
+      "year": 2005,
+      "short_note": "Both graduate degrees officially recognised in Colombia by the Ministry of National Education.",
+      "bullets": {
+        "en": ["Undergraduate thesis: *Development of an epidemiological map of zoonotic diseases in Santander, Colombia.*"],
+        "es": ["Tesis de pregrado: *Elaboración de un mapa epidemiológico de las enfermedades zoonóticas en Santander (Colombia).*"]
+      }
+    }
+  ],
+
+  "training": [
+    { "en": "\"Phenotypic Prediction Workshop\". Webinar — University of Florida. 08/2015", "es": "\"Phenotypic Prediction Workshop\". Webinar — University of Florida. 08/2015" },
+    { "en": "\"Design of Breeding Programs with Genomic Selection\". University of New England. 02/2014", "es": "\"Design of Breeding Programs with Genomic Selection\". University of New England. 02/2014" },
+    { "en": "\"Linear and Generalised Mixed Models using ASReml and Meta-analysis in the Biological Sciences\". Faculty of Veterinary Medicine and Animal Science — Universidad Nacional Autónoma de México. 05/2011", "es": "\"Modelos Lineales Mixtos y Generalizados usando ASReml y Metaanálisis en las Ciencias Biológicas\". Facultad de Medicina Veterinaria y Zootecnia — Universidad Nacional Autónoma de México. 05/2011" },
+    { "en": "\"Basic Techniques in Molecular Biology\". Faculty of Veterinary Medicine and Animal Science — Universidad Nacional Autónoma de México. 10/2010", "es": "\"Técnicas Básicas en Biología Molecular\". Facultad de Medicina Veterinaria y Zootecnia — Universidad Nacional Autónoma de México. 10/2010" },
+    { "en": "\"Hazardous Waste Management in the Department of Genetics and Biostatistics, FMVZ\". Faculty of Veterinary Medicine and Animal Science — Universidad Nacional Autónoma de México. 10/2010", "es": "\"Manejo de residuos peligrosos en el Departamento de Genética y Bioestadística de la FMVZ\". Facultad de Medicina Veterinaria y Zootecnia — Universidad Nacional Autónoma de México. 10/2010" },
+    { "en": "\"An Introduction to Population Genetics Theory: 100 Years after Hardy and Weinberg\". Faculty of Veterinary Medicine and Animal Science — Universidad Nacional Autónoma de México. 08/2010", "es": "\"Una introducción a la teoría de genética de poblaciones: 100 años después de Hardy y Weinberg\". Facultad de Medicina Veterinaria y Zootecnia — Universidad Nacional Autónoma de México. 08/2010" },
+    { "en": "\"The R Software in the Basic Teaching of Statistical Methods\". Faculty of Veterinary Medicine and Animal Science — Universidad Nacional Autónoma de México. 07/2010", "es": "\"El programa R en la enseñanza básica de los métodos estadísticos\". Facultad de Medicina Veterinaria y Zootecnia — Universidad Nacional Autónoma de México. 07/2010" }
+  ],
+  "training_executive": "Design of Breeding Programs with Genomic Selection (University of New England); Phenotypic Prediction Workshop (University of Florida); Mixed Models with ASReml (UNAM).",
+
+  "published_theses": [
+    {
+      "en": "Cala-Moreno, N. (2019). *Estimación de efectos de interacción genotipo por ambiente para peso corporal y supervivencia a la cosecha en dos líneas genéticas de camarón blanco del Pacífico Penaeus (Litopenaeus) vannamei* [Estimation of genotype-by-environment interaction effects for body weight and survival at harvest in two genetic lines of Pacific white shrimp] [Doctoral dissertation, Universidad Nacional Autónoma de México]. UNAM Digital Repository. https://repositorio.unam.mx/contenidos/3429271",
+      "es": "Cala-Moreno, N. (2019). *Estimación de efectos de interacción genotipo por ambiente para peso corporal y supervivencia a la cosecha en dos líneas genéticas de camarón blanco del Pacífico Penaeus (Litopenaeus) vannamei* [Tesis doctoral, Universidad Nacional Autónoma de México]. Repositorio de la Dirección General de Bibliotecas y Servicios Digitales UNAM. https://repositorio.unam.mx/contenidos/3429271"
+    },
+    {
+      "en": "Cala-Moreno, N. (2013). *Evolución de la variabilidad genética para peso corporal a edad comercial en una población seleccionada de camarón blanco del Pacífico Penaeus (Litopenaeus) vannamei* [Evolution of genetic variability for body weight at commercial age in a selected population of Pacific white shrimp] [Master's thesis, Universidad Nacional Autónoma de México]. UNAM Digital Repository. https://repositorio.unam.mx/contenidos/3479511",
+      "es": "Cala-Moreno, N. (2013). *Evolución de la variabilidad genética para peso corporal a edad comercial en una población seleccionada de camarón blanco del Pacífico Penaeus (Litopenaeus) vannamei* [Tesis de maestría, Universidad Nacional Autónoma de México]. Repositorio de la Dirección General de Bibliotecas y Servicios Digitales UNAM. https://repositorio.unam.mx/contenidos/3479511"
+    }
+  ],
+
+  "_publications_help": "Para agregar una publicación copia un bloque y ajusta. type: peer_reviewed (cuenta en el indicador) o conference_paper. Si no hay 'cite', la cita APA se arma sola con authors, year, title, journal, volume, issue, pages, doi. web: aparece en la página; executive: aparece en el CV ejecutivo.",
+  "publications": [
+    {
+      "type": "peer_reviewed",
+      "year": 2026,
+      "authors": "Caicedo Blanco, Y. A., Carrillo Ordoñez, K. D., Osorio Paez, M. C., Cala-Moreno, N., & da Rocha, C. M. B. M.",
+      "title": "Knowledge about canine visceral leishmaniasis in the municipality of Girón, Santander, Colombia",
+      "web_title": "Knowledge About Canine Visceral Leishmaniasis in the Municipality of Girón, Santander, Colombia",
+      "journal": "EcoHealth",
+      "doi": "10.1007/s10393-026-01853-y",
+      "venue_short": "EcoHealth",
+      "web": true,
+      "executive": true
+    },
+    {
+      "type": "peer_reviewed",
+      "year": 2026,
+      "authors": "Gómez-Rojas, C. J., Martínez-Marín, G., Toledo-Alvarado, H. O., & Cala-Moreno, N.",
+      "title": "Genetic parameters of larval weight and length in yellow mealworm under tropical conditions: heritability and implications for breeding programs",
+      "journal": "animal",
+      "pages": "101784",
+      "doi": "10.1016/j.animal.2026.101784",
+      "venue_short": "Animal",
+      "web": true,
+      "executive": true
+    },
+    {
+      "type": "peer_reviewed",
+      "year": 2025,
+      "authors": "Cala-Moreno, N., Caicedo Blanco, Y. A., García Arévalo, J. L., & Toledo Alvarado, H. O.",
+      "title": "La cabra criolla santandereana: patrimonio genético y sostenibilidad productiva en el nororiente colombiano",
+      "journal": "Spei Domus",
+      "volume": "21",
+      "issue": "1",
+      "pages": "1–16",
+      "doi": "10.16925/2382-4247.2025.01.11",
+      "venue_short": "Spei Domus",
+      "web": true,
+      "executive": true
+    },
+    {
+      "type": "peer_reviewed",
+      "year": 2025,
+      "authors": "Pulido Montes, M. A., Rincón Romero, K., Camargo Angel, A. L., Moreno Medina, D. F., Rojas Maestre, C. C., Serna Villamizar, K. J., & Cala Moreno, N.",
+      "title": "Palliative care nursing interventions to improve quality of life in oncological patients",
+      "journal": "Salud, Ciencia y Tecnología",
+      "volume": "5",
+      "pages": "1620",
+      "url": "https://sct.ageditor.ar/index.php/sct/article/view/1620",
+      "venue_short": "Salud, Ciencia y Tecnología",
+      "web": true,
+      "web_note": "Interdisciplinary publication · View article"
+    },
+    {
+      "type": "peer_reviewed",
+      "year": 2024,
+      "authors": "Ortiz-Padilla, W., Campos-Montes, G. R., Cala-Moreno, N., & Caballero-Zamora, A.",
+      "title": "Cría y comercialización de insectos comestibles como fuente alternativa de proteína a nivel global",
+      "journal": "Spei Domus",
+      "volume": "20",
+      "issue": "1",
+      "pages": "1–22",
+      "doi": "10.16925/2382-4247.2024.01.02",
+      "venue_short": "Spei Domus",
+      "web": true
+    },
+    {
+      "type": "peer_reviewed",
+      "year": 2023,
+      "authors": "Soto, S. G. N., Villalobos, J. M. B., Moreno, N. C., Monforte, J. G. M., Galván, P. O., Arvisu, R. U., & Alvarado, H. O. T.",
+      "title": "Genome-wide association study for heat stress resistance in Brown Swiss cattle in Yucatan, Mexico",
+      "journal": "Veterinaria México OA",
+      "volume": "10",
+      "venue_short": "Veterinaria México OA",
+      "web": true,
+      "web_note": "Applied genomics and heat stress tolerance.",
+      "executive": true
+    },
+    {
+      "type": "peer_reviewed",
+      "year": 2022,
+      "authors": "Cala Moreno, N., Hernández Rojas, I. K., Merchán Amaya, D. M., Miranda Fontecha, J. D., & Morales López, P. A.",
+      "title": "Influencia del COVID-19 en las dinámicas de exportación, producción y consumo de carne vacuna en Colombia y el mundo",
+      "journal": "Spei Domus",
+      "volume": "18",
+      "issue": "1",
+      "pages": "1–21",
+      "doi": "10.16925/2382-4247.2022.01.04",
+      "venue_short": "Spei Domus"
+    },
+    {
+      "type": "peer_reviewed",
+      "year": 2021,
+      "authors": "Cala-Moreno, N., Campos-Montes, G., Caballero-Zamora, A., Berruecos-Villalobos, J., & Castillo-Juárez, H.",
+      "title": "Genotype-by-environment interaction in White shrimp associated with White Spot Disease",
+      "journal": "Abanico Veterinario",
+      "issue": "11",
+      "pages": "1–16",
+      "doi": "10.21929/abavet2021.13",
+      "venue_short": "Abanico Veterinario",
+      "web": true,
+      "executive": true
+    },
+    {
+      "type": "peer_reviewed",
+      "year": 2019,
+      "authors": "Madalena, F. E., Toledo-Alvarado, H., & Cala-Moreno, N.",
+      "title": "Animals That Produce Dairy Foods: Bos indicus Breeds and Bos indicus × Bos taurus Crosses",
+      "journal": "Reference Module in Food Science, Elsevier",
+      "doi": "10.1016/B978-0-08-100596-5.00619-3",
+      "venue_short": "Elsevier Reference Module",
+      "web": true,
+      "executive": true
+    },
+    {
+      "type": "conference_paper",
+      "year": 2026,
+      "authors": null,
+      "title": "Effect of Commercial Bioadditives on the Productive Performance of Juvenile Oreochromis sp.",
+      "journal": "Revista Facultad Nacional de Agronomía Medellín",
+      "volume": "79",
+      "pages": "158",
+      "label": { "en": "Conference paper", "es": "Ponencia publicada en memorias" },
+      "venue_short": "Revista Facultad Nacional de Agronomía Medellín",
+      "web": true,
+      "web_note": "Conference paper · Vol. 79, p. 158."
+    }
+  ],
+
+  "conference_papers": [
+    {
+      "en": "Cala-Moreno, N., Montaldo, H. H., Ruíz-López, F. J., & Castillo-Juárez, H. (2015, November 25–27). *Deterministic modeling of breeding programs that incorporate genomic selection for the Mexican Holstein population* [Conference presentation abstract]. Reunión Nacional de Investigación Pecuaria, 1(1), 207–209. https://doi.org/10.6084/m9.figshare.14357465.v1",
+      "es": "Cala-Moreno, N., Montaldo, H. H., Ruíz-López, F. J., & Castillo-Juárez, H. (2015, noviembre 25–27). *Modelación determinística de programas de mejoramiento genético que incorporan selección genómica para la población Holstein de México* [Resumen de ponencia]. Reunión Nacional de Investigación Pecuaria, 1(1), 207–209. https://doi.org/10.6084/m9.figshare.14357465.v1"
+    },
+    {
+      "en": "Cala-Moreno, N., Montaldo, H., Campos-Montes, G., & Castillo-Juárez, H. (2014, August 17–22). *Evolution of genetic variability for growth-out survival rate in a selected population of Pacific white shrimp Penaeus (Litopenaeus) vannamei* [Conference presentation abstract]. 10th World Congress of Genetics Applied to Livestock Production. https://doi.org/10.6084/m9.figshare.14363810.v2",
+      "es": "Cala-Moreno, N., Montaldo, H., Campos-Montes, G., & Castillo-Juárez, H. (2014, agosto 17–22). *Evolution of genetic variability for growth-out survival rate in a selected population of Pacific white shrimp Penaeus (Litopenaeus) vannamei* [Resumen de ponencia]. 10th World Congress of Genetics Applied to Livestock Production. https://doi.org/10.6084/m9.figshare.14363810.v2"
+    },
+    {
+      "en": "Montaldo, H. H., Cala-Moreno, N., Ruíz-López, F. J., Campos-Montes, G. R., & Castillo-Juárez, H. (2013, August 9–12). *Evolution of the genetic variability for body weight at harvest size in a selected population of Pacific White shrimp Penaeus (Litopenaeus) vannamei* [Conference presentation abstract]. Aquaculture Europe — European Aquaculture Society Annual Meeting, Trondheim, Norway. https://doi.org/10.6084/m9.figshare.14818812.v1",
+      "es": "Montaldo, H. H., Cala-Moreno, N., Ruíz-López, F. J., Campos-Montes, G. R., & Castillo-Juárez, H. (2013, agosto 9–12). *Evolution of the genetic variability for body weight at harvest size in a selected population of Pacific White shrimp Penaeus (Litopenaeus) vannamei* [Resumen de ponencia]. Aquaculture Europe — European Aquaculture Society, Trondheim, Noruega. https://doi.org/10.6084/m9.figshare.14818812.v1"
+    },
+    {
+      "en": "Cala-Moreno, N., Montaldo, H. H., Castillo-Juárez, H., Campos-Montes, G. R., & Ruíz-López, F. J. (2012, September 10–13). *Evolution of genetic variability for weight at commercial age in a selected population of Pacific white shrimp [Penaeus (Litopenaeus) vannamei]* [Conference presentation abstract]. III Reunión Nacional de Innovación Acuícola y Pesquera, Querétaro, Mexico. https://doi.org/10.6084/m9.figshare.14360069",
+      "es": "Cala-Moreno, N., Montaldo, H. H., Castillo-Juárez, H., Campos-Montes, G. R., & Ruíz-López, F. J. (2012, septiembre 10–13). *Evolución de la variabilidad genética para peso a edad comercial en una población seleccionada de camarón blanco del Pacífico [Penaeus (Litopenaeus) vannamei]* [Resumen de ponencia]. III Reunión Nacional de Innovación Acuícola y Pesquera, Querétaro, México. https://doi.org/10.6084/m9.figshare.14360069"
+    },
+    {
+      "en": "Cala-Moreno, N., Montaldo, H. H., Castillo-Juárez, H., Campos-Montes, G. R., & Ruíz-López, F. J. (2012, September). *Evolution of genetic variability for weight at commercial age in a selected population of Pacific white shrimp [Penaeus (Litopenaeus) vannamei]* [Conference abstract]. 2nd Annual Congress of the Department of Crop and Animal Production, Universidad Autónoma Metropolitana, Mexico City, Mexico. https://doi.org/10.6084/m9.figshare.14818779.v1",
+      "es": "Cala-Moreno, N., Montaldo, H. H., Castillo-Juárez, H., Campos-Montes, G. R., & Ruíz-López, F. J. (2012, septiembre). *Evolución de la variabilidad genética para peso a edad comercial en una población seleccionada de camarón blanco del Pacífico [Penaeus (Litopenaeus) vannamei]* [Resumen de congreso]. 2do. Congreso Anual del Departamento de Producción Agrícola y Animal, Universidad Autónoma Metropolitana, Ciudad de México, México. https://doi.org/10.6084/m9.figshare.14818779.v1"
+    },
+    {
+      "en": "Tapias, J. A., Cala-Moreno, N., & Arcila Q., V. H. (2007, November 1–2). *Development of an epidemiological map of zoonotic diseases in Santander, Colombia* [Conference presentation abstract]. IX Encuentro Nacional y II Internacional de Investigadores de las Ciencias Pecuarias. Revista Colombiana de Ciencias Pecuarias, 20(4), 558–559. https://doi.org/10.6084/m9.figshare.14363648.v1",
+      "es": "Tapias, J. A., Cala-Moreno, N., & Arcila Q., V. H. (2007, noviembre 1–2). *Elaboración de un mapa epidemiológico de las enfermedades zoonóticas en Santander (Colombia)* [Resumen de ponencia]. IX Encuentro Nacional y II Internacional de Investigadores de las Ciencias Pecuarias. Revista Colombiana de Ciencias Pecuarias, 20(4), 558–559. https://doi.org/10.6084/m9.figshare.14363648.v1"
+    }
+  ],
+
+  "posters": [
+    {
+      "en": "Cala-Moreno, N., Montaldo, H. H., Ruíz-López, F. J., Campos-Montes, G. R., & Castillo-Juárez, H. (2013, November 20–23). *Evolution of the genetic variability for body weight at harvest size in a selected population of Pacific White shrimp Penaeus (Litopenaeus) vannamei* [Poster session]. 3rd International Congress on Disease Ecology, Mérida, Yucatán, Mexico. https://doi.org/10.6084/m9.figshare.14367092.v1",
+      "es": "Cala-Moreno, N., Montaldo, H. H., Ruíz-López, F. J., Campos-Montes, G. R., & Castillo-Juárez, H. (2013, noviembre 20–23). *Evolution of the genetic variability for body weight at harvest size in a selected population of Pacific White shrimp Penaeus (Litopenaeus) vannamei* [Cartel]. 3er Congreso Internacional en Ecología de Enfermedades, Mérida, Yucatán, México. https://doi.org/10.6084/m9.figshare.14367092.v1"
+    },
+    {
+      "en": "Cala-Moreno, N., Montaldo, H. H., Castillo-Juárez, H., Campos-Montes, G. R., & Ruíz-López, F. J. (2012, September). *Evolution of genetic variability for weight at commercial age in a selected population of Pacific white shrimp [Penaeus (Litopenaeus) vannamei]* [Poster session]. 2nd Annual Congress of the Department of Crop and Animal Production, Universidad Autónoma Metropolitana, Mexico City, Mexico. https://doi.org/10.6084/m9.figshare.14364392.v1",
+      "es": "Cala-Moreno, N., Montaldo, H. H., Castillo-Juárez, H., Campos-Montes, G. R., & Ruíz-López, F. J. (2012, septiembre). *Evolución de la variabilidad genética para peso a edad comercial en una población seleccionada de camarón blanco del Pacífico [Penaeus (Litopenaeus) vannamei]* [Cartel]. 2do. Congreso Anual del Departamento de Producción Agrícola y Animal, Universidad Autónoma Metropolitana, Ciudad de México, México. https://doi.org/10.6084/m9.figshare.14364392.v1"
+    }
+  ],
+
+  "talks": [
+    {
+      "en": "Cala-Moreno, N. (2021, May 4). *Estimation of genotype-by-environment interaction effects for body weight and survival at harvest in two genetic lines of Pacific white shrimp (Penaeus (Litopenaeus) vannamei) reared in ponds affected and unaffected by White Spot Disease* [PhD dissertation defence]. Faculty of Veterinary Medicine and Animal Science, UNAM, Mexico City, Mexico. https://doi.org/10.6084/m9.figshare.14819118.v1",
+      "es": "Cala-Moreno, N. (2021, mayo 4). *Estimación de efectos de interacción genotipo por ambiente para peso corporal y supervivencia a la cosecha en dos líneas genéticas de camarón blanco del Pacífico (Penaeus (Litopenaeus) vannamei) creciendo en estanques afectados y no afectados por la enfermedad de la mancha blanca* [Defensa de tesis doctoral]. Facultad de Medicina Veterinaria y Zootecnia, UNAM, Ciudad de México, México. https://doi.org/10.6084/m9.figshare.14819118.v1"
+    },
+    {
+      "en": "Cala-Moreno, N. (2018, January 11). *Estimation of effects and genotype-by-environment interaction for traits of zootechnical interest in a population of Pacific white shrimp (Penaeus vannamei) in Mexico* [PhD candidature presentation]. Faculty of Veterinary Medicine and Animal Science, UNAM, Mexico City, Mexico. https://doi.org/10.6084/m9.figshare.14819355.v1",
+      "es": "Cala-Moreno, N. (2018, enero 11). *Estimación de efectos e interacción genotipo por ambiente para características de interés zootécnico en una población de camarón blanco del Pacífico (Penaeus vannamei) en México* [Presentación de candidatura doctoral]. Facultad de Medicina Veterinaria y Zootecnia, UNAM, Ciudad de México, México. https://doi.org/10.6084/m9.figshare.14819355.v1"
+    },
+    {
+      "en": "Cala-Moreno, N. (2014, October 7). *Evolution of genetic variability for growth and survival in a population of Pacific white shrimp* [Conference presentation]. Institutional Seminars, Faculty of Veterinary Medicine and Animal Science, UNAM, Mexico City, Mexico. https://doi.org/10.6084/m9.figshare.14367962.v1",
+      "es": "Cala-Moreno, N. (2014, octubre 7). *Evolución de la variabilidad genética para crecimiento y supervivencia en una población de camarón blanco del Pacífico* [Ponencia]. Seminarios Institucionales, Facultad de Medicina Veterinaria y Zootecnia, UNAM, Ciudad de México, México. https://doi.org/10.6084/m9.figshare.14367962.v1"
+    },
+    {
+      "en": "Cala-Moreno, N. (2013, June). *Optimisation of breeding programmes using genomic information* [PhD application presentation]. Faculty of Veterinary Medicine and Animal Science, UNAM, Mexico City, Mexico. https://doi.org/10.6084/m9.figshare.14368019.v1",
+      "es": "Cala-Moreno, N. (2013, junio). *Optimización de programas de mejoramiento genético usando información genómica* [Presentación de postulación doctoral]. Facultad de Medicina Veterinaria y Zootecnia, UNAM, Ciudad de México, México. https://doi.org/10.6084/m9.figshare.14368019.v1"
+    },
+    {
+      "en": "Cala-Moreno, N. (2012, August). *Evolution of genetic variability for weight at commercial age in a selected population of Pacific white shrimp Penaeus (Litopenaeus) vannamei* [Conference presentation]. VII Congress of the Master's and Doctoral Programme in Animal Production and Health Sciences, UNAM, Mexico City, Mexico. https://doi.org/10.6084/m9.figshare.14367911.v2",
+      "es": "Cala-Moreno, N. (2012, agosto). *Evolución de la variabilidad genética para peso a edad comercial en una población seleccionada de camarón blanco del Pacífico Penaeus (Litopenaeus) vannamei* [Ponencia]. VII Congreso de Maestría y Doctorado en Ciencias de la Producción y de la Salud Animal, UNAM, Ciudad de México, México. https://doi.org/10.6084/m9.figshare.14367911.v2"
+    },
+    {
+      "en": "Cala-Moreno, N. (2012, June). *Genetic trend* [Master's teaching presentation — Quantitative Genetics II]. Lecture on genetic trend, history and estimation. Faculty of Veterinary Medicine and Animal Science, UNAM, Mexico City, Mexico. https://prezi.com/jvrwuwdree0t/tendencia-genetica/",
+      "es": "Cala-Moreno, N. (2012, junio). *Tendencia genética* [Presentación de maestría — Genética Cuantitativa II]. Clase sobre tendencia genética, historia y estimación. Facultad de Medicina Veterinaria y Zootecnia, UNAM, Ciudad de México, México. https://prezi.com/jvrwuwdree0t/tendencia-genetica/"
+    }
+  ],
+
+  "events": [
+    { "en": "Machine Learning in Genomics: Tools, Resources, Clinical Applications and Ethics. 04/2021", "es": "Machine Learning in Genomics: Tools, Resources, Clinical Applications and Ethics. 04/2021" },
+    { "en": "15th International Aquaculture Forum. 04/2021", "es": "15vo Foro Internacional de Acuicultura. 04/2021" },
+    { "en": "1st AGROGENÓMICA Meeting. 03/2021", "es": "1er Encuentro de AGROGENÓMICA. 03/2021" },
+    { "en": "II Meeting of the Young Researchers Seedbed. 06/2002", "es": "II Encuentro Semillero de Jóvenes Investigadores. 06/2002" },
+    { "en": "II Seminar on Advances in Small Animal Clinical Practice. 10/2001", "es": "II Seminario de Actualización en Clínica de Pequeños Animales. 10/2001" },
+    { "en": "First Green Agricultural Seminar. 05/2000", "es": "Primer Seminario Agropecuario Verde. 05/2000" }
+  ],
+
+  "research_groups": {
+    "en": "Animal Sciences Research Group (GRICA), Faculty of Veterinary Medicine and Animal Science, Universidad Cooperativa de Colombia — Category A1, Colciencias (Colombian Ministry of Science). Active collaboration with the Nursing Research Group of the Universidad Cooperativa de Colombia.",
+    "es": "Grupo de Investigación en Ciencias Animales (GRICA), Facultad de Medicina Veterinaria y Zootecnia, Universidad Cooperativa de Colombia — Categoría A1 en Colciencias. Colaboración activa con el grupo de investigación de enfermería de la Universidad Cooperativa de Colombia."
+  },
+
+  "projects": [
+    {
+      "title": { "en": "Estimation of genetic parameters for production traits in a genetic nucleus of *Tenebrio molitor* under tropical conditions.", "es": "Estimación de parámetros genéticos para características productivas en un núcleo genético de *Tenebrio molitor* bajo condiciones de trópico." },
+      "details": { "en": "Principal investigator: Cala-Moreno, N. Co-investigators: Caballero-Zamora, A.; Ortiz-Padilla, W. Mid-scale funded project, in collaboration with Universidad Autónoma Metropolitana — Xochimilco, Mexico City, Mexico.", "es": "Investigador principal: Cala-Moreno, N. Coinvestigadores: Caballero-Zamora, A.; Ortiz-Padilla, W. Proyecto de mediana cuantía, en colaboración con la Universidad Autónoma Metropolitana — sede Xochimilco, Ciudad de México, México." }
+    },
+    {
+      "title": { "en": "Effects of packaging and storage time on the nutritional, organoleptic and microbiological quality of red tilapia (*Oreochromis* spp.) in a Biofloc technology system.", "es": "Efectos del empacado y tiempo de almacenamiento sobre la calidad nutricional, organoléptica y microbiológica de la tilapia roja (*Oreochromis* spp.) en un sistema con tecnología Biofloc." },
+      "details": { "en": "Principal investigator: Cala-Delgado, D. Co-investigators: Cala-Moreno, N.; Hernández-Martínez, I. Y. Mid-scale funded project.", "es": "Investigador principal: Cala-Delgado, D. Coinvestigadores: Cala-Moreno, N.; Hernández-Martínez, I. Y. Proyecto de mediana cuantía." }
+    },
+    {
+      "title": { "en": "Genome-wide association study for heat stress and gastrointestinal parasite tolerance in a native population of Santandereana Creole goat.", "es": "Estudio de asociación genómica para la tolerancia al estrés calórico y parasitosis gastrointestinales en una población autóctona de cabra criolla santandereana." },
+      "details": { "en": "Principal investigator: Cala-Moreno, N. Co-investigators: Toledo-Alvarado, H. O.; Caicedo-Blanco, Y. A.; García-Arévalo, J. L. Mid-scale funded project, in collaboration with Universidad Nacional Autónoma de México, Mexico City, Mexico.", "es": "Investigador principal: Cala-Moreno, N. Coinvestigadores: Toledo-Alvarado, H. O.; Caicedo-Blanco, Y. A.; García-Arévalo, J. L. Proyecto de mediana cuantía, en colaboración con la Universidad Nacional Autónoma de México, Ciudad de México, México." }
+    },
+    {
+      "title": { "en": "Physiological, haematological and biochemical profile in native goats under gastrointestinal parasitism by *Trichostrongylus* spp. and *Haemonchus contortus*.", "es": "Perfil fisiológico, hematológico y bioquímico en cabras autóctonas bajo parasitosis gastrointestinales por *Trichostrongylus* spp. y *Haemonchus contortus*." },
+      "details": { "en": "Principal investigator: Cala-Moreno, N. Co-investigators: Jaimes-Dueñez, J. E.; Toledo-Alvarado, H. O. Mid-scale project in preparation, in collaboration with Universidad Nacional Autónoma de México, Mexico City, Mexico.", "es": "Investigador principal: Cala-Moreno, N. Coinvestigadores: Jaimes-Dueñez, J. E.; Toledo-Alvarado, H. O. Proyecto en formulación, mediana cuantía, en colaboración con la Universidad Nacional Autónoma de México, Ciudad de México, México." }
+    },
+    {
+      "title": { "en": "Genetic variability for production traits in a genetic nucleus of *Zophobas morio* (Coleoptera: Tenebrionidae).", "es": "Variabilidad genética para características de interés productivo en un núcleo genético de *Zophobas morio* (Coleoptera: Tenebrionidae)." },
+      "details": { "en": "Principal investigator: Cala-Moreno, N. Co-investigators: Cala-Delgado, D.; Toledo-Alvarado, H. O. Mid-scale project in preparation, in collaboration with Universidad Nacional Autónoma de México, Mexico City, Mexico.", "es": "Investigador principal: Cala-Moreno, N. Coinvestigadores: Cala-Delgado, D.; Toledo-Alvarado, H. O. Proyecto en formulación, mediana cuantía, en colaboración con la Universidad Nacional Autónoma de México, Ciudad de México, México." }
+    },
+    {
+      "title": { "en": "Genome-wide association study for heat stress and haemoparasite tolerance in a native population of the Chino Santandereano breed.", "es": "Estudio de asociación genómica para la tolerancia al estrés por calor y hemoparasitosis en una población autóctona de raza Chino santandereano." },
+      "details": { "en": "Principal investigator: Cala-Moreno, N. Mid-scale project in preparation.", "es": "Investigador principal: Cala-Moreno, N. Proyecto en formulación, mediana cuantía." }
+    }
+  ],
+
+  "supervised_intro": { "en": "Universidad Cooperativa de Colombia — Bucaramanga, unless otherwise stated.", "es": "Universidad Cooperativa de Colombia — Bucaramanga, salvo indicación contraria." },
+  "supervised": [
+    { "en": "*Clostridium butyricum* as a probiotic for the control of *Salmonella* spp. in laying hens. Master's thesis, completed, 2026.", "es": "*Clostridium butyricum* como probiótico para el control de *Salmonella* spp. en aves ponedoras. Tesis de maestría concluida, 2026." },
+    { "en": "Genetic parameters for larval weight and length in yellow mealworm (*Tenebrio molitor*) under tropical conditions. Master's thesis, completed, 2026.", "es": "Parámetros genéticos para peso y longitud larvaria del gusano amarillo de la harina (*Tenebrio molitor*) en condiciones de trópico. Tesis de maestría concluida, 2026." },
+    { "en": "Assessment of the impact of biological, environmental and genetic factors associated with pregnancy rate in in vitro embryo transfer programmes in cattle. Master's thesis, completed, 2025.", "es": "Evaluación del impacto de factores biológicos, ambientales y genéticos asociados con la tasa de preñez en programas de transferencia de embriones in vitro en bovinos. Tesis de maestría concluida, 2025." },
+    { "en": "Association between gastrointestinal parasitism (*Haemonchus contortus* and *Trichostrongylus* spp.) and haematological parameters in the Santandereana Creole goat. Completed, 2026.", "es": "Asociación entre parasitosis gastrointestinales (*Haemonchus contortus* y *Trichostrongylus* spp.) y parámetros hematológicos en cabra criolla santandereana. Tesis concluida, 2026." },
+    { "en": "Health status modelling in the Santandereana Creole goat through the integration of parasite load, haematological parameters and clinical variables. Completed, 2026.", "es": "Modelamiento del estado sanitario en cabra criolla santandereana mediante la integración de carga parasitaria, parámetros hematológicos y variables clínicas. Tesis concluida, 2026." },
+    { "en": "Genome-wide association for milk production and conformation traits in goats: a systematic review, 2010–2025. Completed, 2026.", "es": "Asociación genómica para producción láctea y características de conformación en cabras: revisión sistemática 2010–2025. Tesis concluida, 2026." },
+    { "en": "Polystyrene biodegradation in the diet of *Tenebrio molitor*: a systematic review. Completed, 2026.", "es": "Biodegradación del poliestireno en la dieta del *Tenebrio molitor*: una revisión sistemática. Tesis concluida, 2026." },
+    { "en": "Practical manual for the management of small animal emergencies using ultrasonography at the Bivett veterinary centre. Completed, 2025.", "es": "Manual práctico para el manejo de urgencias en pequeños animales mediante ultrasonografía en el centro veterinario Bivett. Tesis concluida, 2025." },
+    { "en": "Gastrointestinal parasitism (*Haemonchus contortus* and *Trichostrongylus* spp.) and physiological constants in the Santandereana Creole goat. Completed, 2025.", "es": "Parasitosis gastrointestinales (*Haemonchus contortus* y *Trichostrongylus* spp.) y constantes fisiológicas en cabra criolla santandereana. Tesis concluida, 2025." },
+    { "en": "Effect of different feed substrates on larval weight in *Tenebrio molitor*: a systematic review with meta-analysis. Completed, 2025.", "es": "Efecto de diferentes sustratos alimenticios sobre el peso larvario en *Tenebrio molitor*: revisión sistemática con metaanálisis. Tesis concluida, 2025." },
+    { "en": "Oestrus synchronisation protocols in buffalo (*Bubalus bubalis*): a systematic literature review. Completed, 2022.", "es": "Protocolos de sincronización de celo en búfalos (*Bubalus bubalis*): revisión sistemática de literatura. Tesis concluida, 2022." },
+    { "en": "Phenotypic trend for body weight and its association with gastrointestinal parasitism in the Santandereana Creole goat. DVM dissertation, completed, 2024.", "es": "Tendencia fenotípica para peso corporal y su asociación con parasitosis gastrointestinales en cabra criolla santandereana. Trabajo de grado MVZ concluido, 2024." },
+    { "en": "Weight, length and survival at the larval stage of *Tenebrio molitor* reared under two substrates and two photoperiods. DVM dissertation, completed, 2024.", "es": "Peso, longitud y supervivencia en etapa larvaria del *Tenebrio molitor* creciendo en dos sustratos y fotoperiodos diferentes. Trabajo de grado MVZ concluido, 2024." },
+    { "en": "Fitted lactation curve models for calcium in Holstein cows. DVM dissertation, completed, 2024.", "es": "Modelos ajustados para la curva de lactancia para el calcio en vacas Holstein. Trabajo de grado MVZ concluido, 2024." },
+    { "en": "Fitted lactation curve models for phosphorus in Holstein cows in Mexico. DVM dissertation, completed, 2024.", "es": "Modelos ajustados para la curva de lactancia para el fósforo en vacas Holstein de México. Trabajo de grado MVZ concluido, 2024." },
+    { "en": "Physiological variables in the Santandereana Creole goat and their association with gastrointestinal parasitism by *Haemonchus contortus* and *Trichostrongylus*. DVM dissertation, completed, 2024.", "es": "Variables fisiológicas para la cabra criolla santandereana y su asociación con parasitosis gastrointestinales por *Haemonchus contortus* y *Trichostrongylus*. Trabajo de grado MVZ concluido, 2024." },
+    { "en": "Factors affecting growth and survival in Nile tilapia (*Oreochromis niloticus*): a systematic review with meta-analysis. DVM dissertation, completed, 2024.", "es": "Factores que afectan el crecimiento y la supervivencia en tilapia del Nilo (*Oreochromis niloticus*): revisión sistemática con metaanálisis. Trabajo de grado MVZ concluido, 2024." },
+    { "en": "Factors affecting the survival of *Tenebrio molitor*: a systematic review. DVM dissertation, completed, 2023.", "es": "Factores que afectan la supervivencia del *Tenebrio molitor*: revisión sistemática. Trabajo de grado MVZ concluido, 2023." },
+    { "en": "Heritability for larval length using traditional methods in the mealworm (*Tenebrio molitor*). DVM dissertation, completed, 2023.", "es": "Heredabilidad para la longitud larvaria usando métodos tradicionales en el gusano de harina (*Tenebrio molitor*). Trabajo de grado MVZ concluido, 2023." },
+    { "en": "Effect of different substrates and stocking densities on larval weight in *Tenebrio molitor*: a systematic review with meta-analysis. DVM dissertation, completed, 2023.", "es": "Efecto de diferentes sustratos y densidades de siembra en el peso larvario en *Tenebrio molitor*: revisión sistemática con metaanálisis. Trabajo de grado MVZ concluido, 2023." },
+    { "en": "Influence of COVID-19 on the dynamics of beef export, production and consumption in Colombia and worldwide: a monographic review. DVM dissertation, completed, 2022.", "es": "Influencia del COVID-19 en las dinámicas de exportación, producción y consumo de carne vacuna en Colombia y el mundo: una revisión monográfica. Trabajo de grado MVZ concluido, 2022." },
+    { "en": "Genetic selection and improvement as a determinant of beef quality and productivity. DVM dissertation, completed, 2022.", "es": "Selección genética y mejoramiento como determinante de la calidad y productividad de la carne de res. Trabajo de grado MVZ concluido, 2022." },
+    { "en": "Zootechnical parameters of the F1 cross between COBB 500 and *Gallus domesticus*: a case report. DVM dissertation, completed, 2022.", "es": "Parámetros zootécnicos de los F1 resultantes del cruce entre el COBB 500 y el *Gallus domesticus*: reporte de caso. Trabajo de grado MVZ concluido, 2022." }
+  ],
+
+  "experience": [
+    {
+      "title": { "en": "Founder and Scientific Director · Wisegenex", "es": "Fundador y Director Científico · Wisegenex" },
+      "meta": { "en": "Colombia · June 2026 – Present · Venture in formation", "es": "Colombia · Junio 2026 – Actualidad · Empresa en creación" },
+      "bullets": {
+        "en": [
+          "Genetic improvement and data analysis consulting for the livestock sector.",
+          "Development of quantitative genetics tools for producers and technical advisers.",
+          "Scientific direction: methodological design, selection criteria and interpretation of genetic and genomic information for breeding decisions."
+        ],
+        "es": [
+          "Asesoría en mejoramiento genético y análisis de datos para el sector ganadero.",
+          "Desarrollo de herramientas de genética cuantitativa para productores y asistentes técnicos.",
+          "Dirección científica: diseño metodológico, criterios de selección e interpretación de información genética y genómica para la toma de decisiones en programas de mejoramiento."
+        ]
+      },
+      "executive": {
+        "title": "Founder and Scientific Director · Wisegenex",
+        "meta": "Colombia · June 2026 – Present · Venture in formation",
+        "bullets": [
+          "Genetic improvement and data analysis consulting for the livestock sector.",
+          "Development of quantitative genetics tools for producers and technical advisers.",
+          "Scientific direction of methodological design, selection criteria and the interpretation of genetic and genomic information for breeding decisions."
+        ]
+      }
+    },
+    {
+      "title": { "en": "Full-Time Research Professor", "es": "Profesor Investigador de Tiempo Completo" },
+      "meta": { "en": "Universidad Cooperativa de Colombia · Bucaramanga, Colombia · February 2022 – June 2026", "es": "Universidad Cooperativa de Colombia · Bucaramanga, Colombia · Febrero 2022 – Junio 2026" },
+      "bullets": {
+        "en": [
+          "Undergraduate and graduate teaching in genetics, quantitative genetics, biostatistics, experimental design, research methodology and academic writing.",
+          "Supervision of undergraduate dissertations and master's theses in animal genetics, animal production, epidemiology and systematic reviews.",
+          "Design, management and delivery of research projects in genetics, genomics, sustainable production and animal health.",
+          "Production of peer-reviewed articles, outreach articles and other research outputs.",
+          "Curriculum design and updating for undergraduate and graduate programmes.",
+          "Methodological and statistical consulting for institutional research projects.",
+          "Participation in quality assurance, self-assessment and institutional academic strengthening processes."
+        ],
+        "es": [
+          "Docencia en pregrado y posgrado en genética, genética cuantitativa, bioestadística, diseño experimental, metodología de la investigación y escritura académica.",
+          "Dirección de trabajos de grado y tesis de maestría en áreas relacionadas con genética animal, producción animal, epidemiología y revisiones sistemáticas.",
+          "Formulación, gestión y ejecución de proyectos de investigación en genética, genómica, producción sostenible y salud animal.",
+          "Producción de artículos científicos, artículos de divulgación y demás productos derivados de investigación.",
+          "Diseño y actualización curricular para programas académicos de pregrado y posgrado.",
+          "Asesoría metodológica y estadística para proyectos de investigación institucionales.",
+          "Participación en procesos de aseguramiento de la calidad, autoevaluación y fortalecimiento académico institucional."
+        ]
+      },
+      "achievements": {
+        "en": [
+          "Supervision of more than 20 completed dissertations and theses.",
+          "Principal investigator on funded projects in *Tenebrio molitor* and the Santandereana Creole goat.",
+          "Publication of articles in national and international peer-reviewed journals.",
+          "Contribution to the academic design of graduate programmes.",
+          "Development of scientific, academic and knowledge-transfer outputs from institutional projects."
+        ],
+        "es": [
+          "Dirección de más de 20 trabajos de grado y tesis culminadas.",
+          "Investigador principal de proyectos financiados en *Tenebrio molitor* y cabra criolla santandereana.",
+          "Publicación de artículos científicos en revistas indexadas nacionales e internacionales.",
+          "Participación en la formulación académica de programas de posgrado.",
+          "Desarrollo de productos científicos, académicos y de apropiación social del conocimiento."
+        ]
+      },
+      "executive": {
+        "title": "Full-Time Research Professor · Universidad Cooperativa de Colombia",
+        "meta": "Bucaramanga, Colombia · February 2022 – June 2026",
+        "bullets": [
+          "Undergraduate and graduate teaching in genetics, quantitative genetics, biostatistics, experimental design and research methodology.",
+          "Principal investigator on funded projects in *Tenebrio molitor* and the Santandereana Creole goat, in collaboration with UNAM and UAM Xochimilco.",
+          "Supervision of more than 20 completed dissertations and master's theses; contribution to graduate curriculum design.",
+          "Methodological and statistical consulting for institutional research projects."
+        ]
+      }
+    },
+    {
+      "title": { "en": "Adjunct Lecturer", "es": "Profesor Catedrático" },
+      "meta": { "en": "Universidad Cooperativa de Colombia · Bucaramanga, Colombia · August 2021 – December 2022", "es": "Universidad Cooperativa de Colombia · Bucaramanga, Colombia · Agosto 2021 – Diciembre 2022" },
+      "bullets": {
+        "en": [
+          "Teaching in quantitative genetics, animal breeding, experimental design and academic writing.",
+          "Planning, delivery and assessment of teaching and learning activities under the institutional educational model.",
+          "Academic mentoring and guidance of undergraduate students.",
+          "Design of activities aimed at critical thinking, research and problem solving.",
+          "Integration of information and communication technologies into teaching processes."
+        ],
+        "es": [
+          "Docencia en cursos de genética cuantitativa, mejoramiento genético animal, diseño experimental y escritura académica.",
+          "Planeación, desarrollo y evaluación de actividades de enseñanza-aprendizaje bajo el modelo educativo institucional.",
+          "Acompañamiento y orientación académica de estudiantes de pregrado.",
+          "Diseño de actividades orientadas al pensamiento crítico, la investigación y la resolución de problemas.",
+          "Integración de tecnologías de información y comunicación (TIC) en los procesos de enseñanza."
+        ]
+      },
+      "achievements": {
+        "en": [
+          "Appointed to undergraduate and graduate programmes as a specialist lecturer in genetics and quantitative analysis.",
+          "Supervision of academic work in animal genetics and research methodology.",
+          "Methodological and statistical support for master's students."
+        ],
+        "es": [
+          "Vinculación a programas de pregrado y posgrado como docente especializado en genética y análisis cuantitativo.",
+          "Dirección de trabajos académicos relacionados con genética animal y metodología de la investigación.",
+          "Apoyo metodológico y estadístico para estudiantes de maestría."
+        ]
+      }
+    },
+    {
+      "title": { "en": "Research Projects Consultant", "es": "Asesor en Proyectos de Investigación" },
+      "meta": { "en": "Independent · January 2018 – Present", "es": "Ejercicio independiente · Enero 2018 – Actualidad" },
+      "bullets": {
+        "en": [
+          "Methodological and statistical consulting for research projects in animal genetics, animal production and veterinary sciences.",
+          "Experimental design and data analysis using mixed models, multivariate analysis and advanced statistical tools.",
+          "Support in project design and in undergraduate, master's and doctoral theses.",
+          "Support in scientific writing, results analysis and interpretation of complex biological information.",
+          "Consultancy on genomic selection, GWAS, quantitative genetics and sustainable animal production."
+        ],
+        "es": [
+          "Asesoría metodológica y estadística para proyectos de investigación en genética animal, producción animal y ciencias veterinarias.",
+          "Diseño experimental y análisis de datos mediante modelos mixtos, análisis multivariado y herramientas estadísticas avanzadas.",
+          "Acompañamiento en formulación de proyectos y tesis de pregrado, maestría y doctorado.",
+          "Apoyo en redacción científica, análisis de resultados e interpretación de información biológica compleja.",
+          "Consultoría en selección genómica, estudios GWAS, genética cuantitativa y producción animal sostenible."
+        ]
+      },
+      "achievements": {
+        "en": [
+          "Participation in international projects with researchers from Colombia and Mexico.",
+          "Methodological supervision for undergraduate, master's and doctoral theses.",
+          "Support for indexed scientific publications and funded projects."
+        ],
+        "es": [
+          "Participación en proyectos internacionales con investigadores de Colombia y México.",
+          "Asesoría metodológica para tesis de pregrado, maestría y doctorado.",
+          "Apoyo en publicaciones científicas indexadas y proyectos financiados."
+        ]
+      },
+      "executive": {
+        "title": "Research Projects Consultant · Independent",
+        "meta": "January 2018 – Present",
+        "bullets": [
+          "Methodological and statistical consulting in animal genetics, animal production and veterinary sciences.",
+          "Experimental design and data analysis using mixed models, multivariate analysis and genomic tools.",
+          "Consultancy on genomic selection, GWAS and sustainable animal production for projects in Colombia and Mexico."
+        ]
+      }
+    },
+    {
+      "executive_only": true,
+      "executive": {
+        "title": "Teaching Assistant · UNAM and UAM Xochimilco",
+        "meta": "Mexico City, Mexico · 2013 – 2019",
+        "bullets": [
+          "Teaching and tutoring at undergraduate, master's and doctoral level in Animal Breeding, Quantitative Genetics and Statistics.",
+          "Training of students in data analysis using SPSS and R."
+        ]
+      }
+    },
+    {
+      "title": { "en": "Genetic Improvement Advisor", "es": "Asesor de Mejora Genética" },
+      "meta": { "en": "Colombia · December 2015 – May 2017", "es": "Colombia · Diciembre 2015 – Mayo 2017" },
+      "bullets": {
+        "en": [
+          "Genetic evaluation of registered cattle populations using statistical and genomic tools.",
+          "Development of deterministic models to evaluate genomic selection strategies in Colombian Simmental cattle.",
+          "Analysis and interpretation of pedigree, production and genomic information to support animal breeding programmes.",
+          "Technical advice to organisations and producers involved in genetic selection programmes."
+        ],
+        "es": [
+          "Evaluación genética de poblaciones bovinas registradas mediante herramientas estadísticas y genómicas.",
+          "Desarrollo de modelos determinísticos para evaluar estrategias de selección genómica en ganado Simmental colombiano.",
+          "Análisis e interpretación de información genealógica, productiva y genómica para apoyo a programas de mejoramiento animal.",
+          "Asesoría técnica a organizaciones y productores vinculados a programas de selección genética."
+        ]
+      },
+      "achievements": {
+        "en": [
+          "Contribution to genomic selection implementation strategies for the Simmental breed in Colombia.",
+          "Application of quantitative methodologies to optimise cattle breeding programmes."
+        ],
+        "es": [
+          "Participación en el desarrollo de estrategias de implementación de selección genómica para la raza Simmental en Colombia.",
+          "Aplicación de metodologías cuantitativas para optimizar programas de mejoramiento genético bovino."
+        ]
+      },
+      "executive": {
+        "title": "Genetic Improvement Advisor",
+        "meta": "Colombia · December 2015 – May 2017",
+        "bullets": [
+          "Genetic evaluation of registered cattle populations using statistical and genomic tools.",
+          "Deterministic modelling of genomic selection strategies for Colombian Simmental cattle."
+        ]
+      }
+    },
+    {
+      "title": { "en": "Specialised Sales Representative", "es": "Agente de Ventas Especializadas" },
+      "meta": { "en": "Federico Osorio A. S.A. · Barranquilla, Colombia · May 2009 – July 2010", "es": "Federico Osorio A. S.A. · Barranquilla, Colombia · Mayo 2009 – Julio 2010" },
+      "bullets": {
+        "en": ["Commercialisation of livestock inputs and technical training on the use of veterinary products.", "Management and training of the sales team."],
+        "es": ["Comercialización de insumos de ganadería y charlas educativas sobre el uso de productos veterinarios.", "Gestión y capacitación del cuerpo de ventas."]
+      }
+    },
+    {
+      "title": { "en": "Rainbow Trout Production Instructor", "es": "Instructor de Producción de Trucha Arcoíris" },
+      "meta": { "en": "Servicio Nacional de Aprendizaje (SENA) · Santander, Colombia · May 2008 – December 2008", "es": "Servicio Nacional de Aprendizaje (SENA) · Santander, Colombia · Mayo 2008 – Diciembre 2008" },
+      "bullets": {
+        "en": ["Training of rainbow trout producers in the province of Santa Bárbara, Santander.", "Development of a rainbow trout grow-out programme and management of public funds for its implementation.", "Monitoring and consultancy for emerging small-scale trout enterprises."],
+        "es": ["Capacitación de productores de trucha arcoíris en la provincia de Santa Bárbara, Santander.", "Desarrollo del programa de engorde de trucha arcoíris y administración de recursos del Estado para su implementación.", "Seguimiento y consultoría de empresas domésticas de trucha arcoíris en desarrollo."]
+      }
+    },
+    {
+      "title": { "en": "Sales Manager", "es": "Gerente de Ventas" },
+      "meta": { "en": "Laboratorios V.M. Ltda. · Bogotá, Colombia · January 2007 – October 2007", "es": "Laboratorios V.M. Ltda. · Bogotá, Colombia · Enero 2007 – Octubre 2007" },
+      "bullets": {
+        "en": ["Commercialisation of livestock inputs and management of veterinary product use in domestic animals.", "Management and training of the sales team; staff supervision."],
+        "es": ["Comercialización de insumos de ganadería y gestión del uso de productos veterinarios en animales domésticos.", "Gestión y capacitación del cuerpo de ventas; manejo de personal."]
+      }
+    },
+    {
+      "title": { "en": "Veterinary Store Manager", "es": "Administrador de Almacén Veterinario" },
+      "meta": { "en": "Fondo Ganadero de Santander (FOGASA) · San Alberto, Cesar, Colombia · June 2006 – December 2006", "es": "Fondo Ganadero de Santander (FOGASA) · San Alberto, Cesar, Colombia · Junio 2006 – Diciembre 2006" },
+      "bullets": {
+        "en": ["Veterinary care for livestock operations in the area.", "Commercialisation and administration of livestock inputs; purchasing and inventory management.", "Management of sales and administrative staff, and of the branch's financial resources."],
+        "es": ["Atención médica a producciones animales del área.", "Comercialización y administración de insumos de ganadería; manejo de compras e inventarios.", "Manejo de personal de ventas y administrativo, y gestión de los recursos financieros de la sucursal."]
+      }
+    }
+  ],
+
+  "academic_experience": [
+    {
+      "title": { "en": "Teaching Assistant", "es": "Asistente de Profesor" },
+      "meta": { "en": "Universidad Nacional Autónoma de México · Mexico City, Mexico · February 2018 – December 2019", "es": "Universidad Nacional Autónoma de México · Ciudad de México, México · Febrero 2018 – Diciembre 2019" },
+      "bullets": {
+        "en": ["Development of new lecture content and methodological teaching proposals.", "Support to faculty in marking reports and assignments.", "Teaching and tutoring undergraduate students in Animal Breeding and Statistics."],
+        "es": ["Desarrollo de nuevos contenidos para conferencias y propuestas metodológicas de enseñanza.", "Colaboración con los profesores corrigiendo informes y asignaciones.", "Clases y asesoría a estudiantes de pregrado en \"Mejoramiento genético animal\" y \"Estadística\"."]
+      }
+    },
+    {
+      "title": { "en": "Teaching Assistant", "es": "Asistente de Profesor" },
+      "meta": { "en": "UNAM and Universidad Autónoma Metropolitana — Xochimilco · Mexico City, Mexico · February 2016 – December 2017", "es": "UNAM y Universidad Autónoma Metropolitana — Xochimilco · Ciudad de México, México · Febrero 2016 – Diciembre 2017" },
+      "bullets": {
+        "en": ["Support to faculty in marking reports and assignments.", "Teaching and tutoring undergraduate students in Animal Breeding and Statistics.", "Teaching and tutoring master's and doctoral students in Quantitative Genetics and Statistics."],
+        "es": ["Colaboración con los profesores corrigiendo informes y asignaciones.", "Clases y asesoría a estudiantes de pregrado en \"Mejoramiento genético animal\" y \"Estadística\".", "Clases y asesoría a estudiantes de maestría y doctorado en \"Genética cuantitativa\" y \"Estadística\"."]
+      }
+    },
+    {
+      "title": { "en": "Teaching Assistant", "es": "Asistente de Profesor" },
+      "meta": { "en": "Universidad Nacional Autónoma de México · Mexico City, Mexico · August 2013 – June 2015", "es": "Universidad Nacional Autónoma de México · Ciudad de México, México · Agosto 2013 – Junio 2015" },
+      "bullets": {
+        "en": ["Teaching and tutoring undergraduate and master's students in Animal Breeding, Quantitative Genetics and Statistics.", "Training undergraduate students in the data analysis laboratory using SPSS and R."],
+        "es": ["Clases y tutorías para estudiantes de pregrado y maestría en \"Mejoramiento genético animal\", \"Genética cuantitativa\" y \"Estadística\".", "Capacitación de estudiantes de licenciatura en laboratorio de análisis de datos usando SPSS y R."]
+      }
+    },
+    {
+      "title": { "en": "Veterinary Intern, Poultry Processing Plant", "es": "Pasante Veterinario en Planta Procesadora Avícola" },
+      "meta": { "en": "Pollosan S.A. · Bucaramanga, Colombia · June 2004 – November 2004", "es": "Pollosan S.A. · Bucaramanga, Colombia · Junio 2004 – Noviembre 2004" },
+      "bullets": {
+        "en": ["Supervision of staff and broiler transport.", "Quality control and veterinary supervision in the bird reception area of the processing plant."],
+        "es": ["Supervisión de personal y transporte de aves de engorde.", "Control de calidad y supervisión médica en el área de llegada de las aves a la planta procesadora."]
+      }
+    },
+    {
+      "title": { "en": "Teaching Aide", "es": "Ayudante de Profesor" },
+      "meta": { "en": "Instituto de Enseñanza Media Diversificada (INEM) · Bucaramanga, Santander, Colombia · June 2003 – December 2003", "es": "Instituto de Enseñanza Media Diversificada (INEM) · Bucaramanga, Santander, Colombia · Junio 2003 – Diciembre 2003" },
+      "bullets": {
+        "en": ["Support to technical secondary students in livestock subjects.", "Support to faculty in marking reports and assignments."],
+        "es": ["Asistencia a estudiantes técnicos de secundaria en temas de pecuaria.", "Colaboración con los profesores corrigiendo informes y asignaciones."]
+      }
+    }
+  ],
+
+  "peer_review": [
+    { "en": "Recognised peer evaluator — Minciencias, Colombian Ministry of Science, Technology and Innovation. Junior Researcher (IJ) classification.", "es": "Par evaluador reconocido — Minciencias, Ministerio de Ciencia, Tecnología e Innovación de Colombia. Categoría Investigador Junior (IJ)." },
+    { "en": "Institutional research project reviewer — Universidad Cooperativa de Colombia. 11/2011", "es": "Proyecto institucional — Universidad Cooperativa de Colombia. 11/2011" },
+    { "en": "Manuscript reviewer — Turkish Journal of Fisheries and Aquatic Sciences. 12/2020", "es": "Material para publicación científica — Turkish Journal of Fisheries and Aquatic Sciences. 12/2020" },
+    { "en": "Manuscript reviewer — Spei Domus. 12/2023", "es": "Material para publicación científica — Spei Domus. 12/2023" }
+  ],
+
+  "software": [
+    { "name": "ASReml", "level": { "en": "Advanced", "es": "Avanzado" } },
+    { "name": "JMP", "level": { "en": "Advanced", "es": "Avanzado" } },
+    { "name": "R", "level": { "en": "Advanced", "es": "Avanzado" } },
+    { "name": "MATLAB", "level": { "en": "Intermediate", "es": "Intermedio" } },
+    { "name": "SPSS", "level": { "en": "Intermediate", "es": "Intermedio" } },
+    { "name": "Python", "level": { "en": "Basic", "es": "Básico" } }
+  ],
+
+  "languages": [
+    { "en": "Spanish — Native", "es": "Español — Nativo" },
+    { "en": "English — Intermediate/Advanced", "es": "Inglés — Intermedio/Avanzado" }
+  ],
+
+  "interests": {
+    "en": "Swimming, running, cycling, reading, playing the guitar, painting, photography and photo editing.",
+    "es": "Nadar, correr, montar bicicleta, leer, tocar guitarra, pintar, fotografía y edición de fotografía."
+  },
+
+  "executive": {
+    "profile": "Doctor of Veterinary Medicine and PhD in Animal Production and Health Sciences (UNAM, Mexico), specialising in genetics and biostatistics applied to animal sciences. Experienced in university teaching, research leadership and the supervision of graduate work in quantitative genetics, genomics, experimental design and research methodology. Skilled in the analysis of complex biological data through mixed models, multivariate techniques and genome-wide association studies (GWAS), with a research focus on genetic characterisation, animal adaptation and health under tropical conditions.",
+    "research_lines": [
+      "Santandereana Creole goat: genome-wide association for heat stress tolerance and gastrointestinal parasitism; physiological, haematological and biochemical characterisation under tropical conditions.",
+      "Edible insects (*Tenebrio molitor*, *Zophobas morio*): estimation of genetic parameters and heritability for production traits in genetic nuclei.",
+      "Applied animal breeding: genomic selection strategies, deterministic modelling and genetic evaluation in cattle and aquaculture species."
+    ],
+    "expertise": ["Quantitative genetics", "GWAS", "Genomic selection", "Mixed models", "Experimental design", "Multivariate analysis", "Meta-analysis", "Systematic reviews", "Animal breeding", "Scientific writing"],
+    "extras": [
+      "**Software:** ASReml (advanced), R (advanced), JMP (advanced), MATLAB (intermediate), SPSS (intermediate), Python (basic).",
+      "**Languages:** Spanish (native), English (intermediate/advanced).",
+      "**Minciencias (Colombia):** recognised peer evaluator, Junior Researcher (IJ) classification.",
+      "**Journal peer review:** Turkish Journal of Fisheries and Aquatic Sciences (2020); Spei Domus (2023).",
+      "**Research group:** GRICA — Animal Sciences Research Group, Universidad Cooperativa de Colombia (Colciencias Category A1)."
+    ]
+  }
+}

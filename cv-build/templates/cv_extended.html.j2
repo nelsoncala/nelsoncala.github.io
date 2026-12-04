@@ -1,0 +1,152 @@
+{% set T = {
+  'en': {'location':'Location','phone':'Phone','email':'E-mail','other':'Other e-mails','website':'Website','scholar':'Scholar','cvlac':'CvLAC','cvlac_v':'Minciencias (Colombia) · cod_rh ',
+         'profile':'Professional Profile','indicators':'Academic Indicators','education':'Education','training':'Complementary Training','output':'Scientific Output',
+         'theses':'Published Theses','peer':'Peer-Reviewed Publications','conf':'Conference Papers and Proceedings','posters':'Conference Posters','talks':'Invited Talks and Academic Presentations','events':'Conferences and Seminars Attended',
+         'groups':'Research Groups','projects':'Research Projects','supervised':'Supervised Theses and Dissertations','experience':'Professional Experience','achievements':'Key Achievements',
+         'academic':'Related Academic Experience','review':'Peer Review Activity','software':'Software and Technical Skills','languages':'Languages','interests':'Interests',
+         'i_cit':'citations (Google Scholar)','i_h':'(Google Scholar)','i_th':'supervised theses and dissertations completed','i_pi':'Principal investigator and co-investigator on funded projects',
+         'i_pub':'peer-reviewed publications, national and international','i_ij':'<strong>Junior Researcher (IJ)</strong> and recognised peer evaluator — Minciencias',
+         'cvtitle':'Curriculum Vitae','updated':'Updated','lang':'en'},
+  'es': {'location':'Ciudad','phone':'Celular','email':'Correo','other':'Otros correos','website':'Sitio web','scholar':'Scholar','cvlac':'CvLAC','cvlac_v':'Minciencias (Colombia) · cod_rh ',
+         'profile':'Perfil Profesional','indicators':'Indicadores Académicos','education':'Formación Académica','training':'Entrenamiento Complementario','output':'Producción Científica',
+         'theses':'Tesis Publicadas','peer':'Publicaciones Indexadas','conf':'Presentaciones y Publicaciones en Congresos','posters':'Carteles en Congresos','talks':'Ponencias y Presentaciones Académicas','events':'Asistencia a Congresos y Seminarios',
+         'groups':'Grupos de Investigación','projects':'Proyectos de Investigación','supervised':'Tesis y Trabajos de Grado Dirigidos','experience':'Experiencia Laboral Profesional','achievements':'Logros relevantes',
+         'academic':'Experiencia Académica Relacionada','review':'Par Revisor','software':'Herramientas de Software','languages':'Idiomas','interests':'Aficiones',
+         'i_cit':'citas en Google Scholar','i_h':'(Google Scholar)','i_th':'trabajos de grado y tesis dirigidos','i_pi':'Investigador principal y coinvestigador en proyectos financiados',
+         'i_pub':'publicaciones indexadas nacionales e internacionales','i_ij':'<strong>Investigador Junior (IJ)</strong> y par evaluador reconocido — Minciencias',
+         'cvtitle':'Currículum Vitae','updated':'Actualizado en','lang':'es'}
+}[L] %}
+{% set P = cv.profiles %}
+<!DOCTYPE html>
+<html lang="{{ T.lang }}">
+<head>
+<meta charset="utf-8">
+<title>{{ cv.person.name }} — {{ T.cvtitle }}</title>
+<style>
+{% include "_cv_style.css" %}
+@page { size: A4; margin: 15mm 16mm 15mm 16mm; }
+.head h1 { font-size: 24pt; margin: 0; color: var(--navy); font-weight: 800; letter-spacing: -.01em; line-height: 1.1; }
+.head .deg { color: var(--gold); font-weight: 700; font-size: 10.5pt; margin-top: 2pt; }
+.head .hl { color: var(--navy-2); font-size: 9.5pt; margin-top: 2pt; }
+.contact { display: grid; grid-template-columns: 62pt 1fr 52pt 1fr; gap: 2.5pt 8pt; margin: 10pt 0 4pt; padding-top: 7pt; border-top: .6pt solid var(--line); font-size: 8.8pt; }
+.contact .k { color: var(--muted); }
+.contact .v { color: var(--navy-2); }
+.indicators { background: var(--soft); border-left: 3pt solid var(--gold); padding: 7pt 10pt; display: grid; grid-template-columns: 1fr 1fr; gap: 2pt 18pt; }
+.indicators div { break-inside: avoid; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2pt 10pt; }
+</style>
+</head>
+<body>
+
+<div class="head">
+  <h1>{{ cv.person.name }}</h1>
+  <div class="deg">{{ cv.person.degrees[L] }}</div>
+  <div class="hl">{{ cv.person.headline[L] }}</div>
+</div>
+
+<div class="contact">
+  <span class="k">{{ T.location }}</span><span class="v">{{ cv.person.location }}</span>
+  <span class="k">ORCID</span><a class="v" href="https://orcid.org/{{ P.orcid }}">{{ P.orcid }}</a>
+  <span class="k">{{ T.phone }}</span><span class="v">{{ cv.person.phone }}</span>
+  <span class="k">{{ T.scholar }}</span><a class="v" href="https://scholar.google.com/citations?user={{ P.scholar_user }}">scholar.google.com/citations?user={{ P.scholar_user }}</a>
+  <span class="k">{{ T.email }}</span><a class="v" href="mailto:{{ cv.primary_email }}">{{ cv.primary_email }}</a>
+  <span class="k">{{ T.website }}</span><a class="v" href="https://{{ P.website }}">{{ P.website }}</a>
+  <span class="k">{{ T.other }}</span><span class="v">{% for e in cv.other_emails %}<a href="mailto:{{ e }}">{{ e }}</a>{% if not loop.last %}<br>{% endif %}{% endfor %}</span>
+  <span class="k">GitHub</span><a class="v" href="https://github.com/{{ P.github }}">github.com/{{ P.github }}</a>
+  <span class="k">LinkedIn</span><a class="v" href="https://www.linkedin.com/in/{{ P.linkedin }}">linkedin.com/in/{{ P.linkedin }}</a>
+  <span class="k">{{ T.cvlac }}</span><a class="v" href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh={{ P.cvlac_cod_rh }}">{{ T.cvlac_v }}{{ P.cvlac_cod_rh }}</a>
+</div>
+
+<h2 class="sec">{{ T.profile }}</h2>
+{% for para in cv.profile[L] %}<p>{{ para | md }}</p>
+{% endfor %}
+
+<h2 class="sec">{{ T.indicators }}</h2>
+<div class="indicators">
+  <div><strong>{{ cv.metrics.citations }}</strong> {{ T.i_cit }}</div>
+  <div>{{ cv.education[0].indicator[L].replace(' — ', '</strong> — ').join(['<strong>','']) }}</div>
+  <div><strong>h-index: {{ cv.metrics.h_index }}</strong> {{ T.i_h }}</div>
+  <div>{{ cv.education[1].indicator[L].replace(' — ', '</strong> — ').join(['<strong>','']) }}</div>
+  <div><strong>{{ cv.metrics.theses_supervised }}</strong> {{ T.i_th }}</div>
+  <div><strong>{{ cv.metrics.peer_reviewed }}</strong> {{ T.i_pub }}</div>
+  <div>{{ T.i_pi }}</div>
+  <div>{{ T.i_ij }}</div>
+</div>
+
+<h2 class="sec">{{ T.education }}</h2>
+{% for ed in cv.education %}
+<div class="item">
+  <div class="item-title">{{ ed.degree[L] }}</div>
+  <div class="item-meta">{{ ed.institution[L] }} · {{ ed.year }}</div>
+  <ul>{% for b in ed.bullets[L] %}<li>{{ b | md }}</li>{% endfor %}</ul>
+</div>
+{% endfor %}
+
+<h2 class="sec">{{ T.training }}</h2>
+<ol>{% for t in cv.training %}<li>{{ t[L] | md }}</li>{% endfor %}</ol>
+
+<h2 class="sec">{{ T.output }}</h2>
+<h3 class="sub">{{ T.theses }}</h3>
+<ol class="cite">{% for t in cv.published_theses %}<li>{{ t[L] | md }}</li>{% endfor %}</ol>
+
+<h3 class="sub">{{ T.peer }}</h3>
+<ol class="cite">{% for p in cv.peer_reviewed %}<li>{{ cite(p, L) | md }}</li>{% endfor %}</ol>
+
+<h3 class="sub">{{ T.conf }}</h3>
+<ol class="cite">
+{% for p in cv.new_conference_papers %}<li>{{ cite(p, L) | md }}</li>{% endfor %}
+{% for c in cv.conference_papers %}<li>{{ c[L] | md }}</li>{% endfor %}
+</ol>
+
+<h3 class="sub">{{ T.posters }}</h3>
+<ol class="cite">{% for c in cv.posters %}<li>{{ c[L] | md }}</li>{% endfor %}</ol>
+
+<h3 class="sub">{{ T.talks }}</h3>
+<ol class="cite">{% for c in cv.talks %}<li>{{ c[L] | md }}</li>{% endfor %}</ol>
+
+<h3 class="sub">{{ T.events }}</h3>
+<ol>{% for c in cv.events %}<li>{{ c[L] | md }}</li>{% endfor %}</ol>
+
+<h2 class="sec">{{ T.groups }}</h2>
+<p>{{ cv.research_groups[L] | md }}</p>
+
+<h2 class="sec">{{ T.projects }}</h2>
+<ol>{% for pr in cv.projects %}<li><strong>{{ pr.title[L] | md }}</strong> {{ pr.details[L] | md }}</li>{% endfor %}</ol>
+
+<h2 class="sec">{{ T.supervised }}</h2>
+<p style="color:var(--muted);font-style:italic">{{ cv.supervised_intro[L] }}</p>
+<ol>{% for s in cv.supervised %}<li>{{ s[L] | md }}</li>{% endfor %}</ol>
+
+{% macro job(x) %}
+<div class="item">
+  <div class="item-title">{{ x.title[L] }}</div>
+  <div class="item-meta">{{ x.meta[L] }}</div>
+  <ul>{% for b in x.bullets[L] %}<li>{{ b | md }}</li>{% endfor %}</ul>
+  {% if x.achievements %}
+  <div class="ach-title">{{ T.achievements }}</div>
+  <ul>{% for b in x.achievements[L] %}<li>{{ b | md }}</li>{% endfor %}</ul>
+  {% endif %}
+</div>
+{% endmacro %}
+
+<h2 class="sec">{{ T.experience }}</h2>
+{% for x in cv.experience if not x.executive_only %}{{ job(x) }}{% endfor %}
+
+<h2 class="sec">{{ T.academic }}</h2>
+{% for x in cv.academic_experience %}{{ job(x) }}{% endfor %}
+
+<h2 class="sec">{{ T.review }}</h2>
+<ol>{% for r in cv.peer_review %}<li>{{ r[L] | md }}</li>{% endfor %}</ol>
+
+<h2 class="sec">{{ T.software }}</h2>
+<div class="grid3">{% for s in cv.software %}<div><strong>{{ s.name }}</strong> — {{ s.level[L] }}</div>{% endfor %}</div>
+
+<h2 class="sec">{{ T.languages }}</h2>
+<div class="grid3">{% for l in cv.languages %}<div>{{ l[L] }}</div>{% endfor %}</div>
+
+<h2 class="sec">{{ T.interests }}</h2>
+<p>{{ cv.interests[L] }}</p>
+
+<div class="footer">{{ cv.person.name }}, PhD · {{ T.cvtitle }} · {{ T.updated }} {{ cv.meta.updated[L] }} · {{ P.website }}</div>
+</body>
+</html>

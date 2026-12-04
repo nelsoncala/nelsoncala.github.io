@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nelson Cala-Moreno, PhD. Academic profile, research, publications, teaching and academic tools in genetics, biostatistics and animal science." />
+  <title>Nelson Cala-Moreno, PhD | Academic Portfolio</title>
+
+  <style>
+    :root{
+      --bg:#f4f7fb;
+      --paper:#ffffff;
+      --ink:#132033;
+      --muted:#607086;
+      --line:#dbe5ef;
+      --navy:#0f2d4a;
+      --navy2:#173d63;
+      --gold:#9a742e;
+      --soft:#eef4fa;
+      --soft2:#f8fafc;
+      --green:#1f6b43;
+      --amber:#8a5f13;
+      --shadow:0 18px 48px rgba(15,45,74,.11);
+      --max:1200px;
+      --radius:26px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif;
+      color:var(--ink);
+      background:
+        radial-gradient(circle at 10% 0%, rgba(23,61,99,.08), transparent 28%),
+        radial-gradient(circle at 95% 7%, rgba(154,116,46,.08), transparent 21%),
+        var(--bg);
+      line-height:1.62;
+      -webkit-font-smoothing:antialiased;
+    }
+    a{color:var(--navy2);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+
+    header{
+      position:sticky;
+      top:0;
+      z-index:30;
+      background:rgba(255,255,255,.90);
+      backdrop-filter:blur(12px);
+      border-bottom:1px solid rgba(219,229,239,.86);
+    }
+    .nav{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:13px 20px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:18px;
+    }
+    .brand{display:grid;gap:1px}
+    .brand strong{font-size:1rem;letter-spacing:-.02em}
+    .brand span{
+      font-size:.75rem;
+      color:var(--muted);
+      letter-spacing:.13em;
+      text-transform:uppercase;
+    }
+    .navlinks{
+      display:flex;
+      flex-wrap:wrap;
+      gap:15px;
+      font-size:.90rem;
+      align-items:center;
+    }
+    .navlinks a{color:var(--ink);opacity:.85}
+    .navlinks a:hover{opacity:1;color:var(--navy2);text-decoration:none}
+
+    .hero{padding:54px 0 26px}
+    .hero-card{
+      position:relative;
+      overflow:hidden;
+      border-radius:38px;
+      background:linear-gradient(135deg, rgba(15,45,74,.985), rgba(23,61,99,.97));
+      color:#fff;
+      box-shadow:var(--shadow);
+    }
+    .hero-card:before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        radial-gradient(circle at 86% 18%, rgba(255,255,255,.17), transparent 20%),
+        linear-gradient(90deg, rgba(255,255,255,.07), transparent 24%);
+      pointer-events:none;
+    }
+    .hero-inner{
+      position:relative;
+      display:grid;
+      grid-template-columns:1.55fr .9fr;
+      gap:30px;
+      padding:50px 42px;
+    }
+    .eyebrow{
+      display:inline-flex;
+      width:fit-content;
+      padding:7px 12px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.16);
+      background:rgba(255,255,255,.08);
+      color:rgba(255,255,255,.88);
+      font-size:.76rem;
+      letter-spacing:.15em;
+      text-transform:uppercase;
+      margin-bottom:18px;
+    }
+    h1{
+      margin:0 0 14px;
+      font-size:clamp(2.3rem,5vw,4.1rem);
+      line-height:1.02;
+      letter-spacing:-.055em;
+    }
+    .subtitle{
+      margin:0 0 22px;
+      font-size:1.12rem;
+      font-weight:650;
+      color:rgba(255,255,255,.93);
+    }
+    .lead{
+      margin:0;
+      max-width:820px;
+      color:rgba(255,255,255,.91);
+      font-size:1.01rem;
+    }
+    .hero-actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding:12px 16px;
+      border-radius:16px;
+      font-weight:700;
+      font-size:.94rem;
+      border:1px solid transparent;
+      transition:.16s ease;
+    }
+    .btn:hover{transform:translateY(-1px);text-decoration:none}
+    .btn.primary{background:#fff;color:var(--navy)}
+    .btn.secondary{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.18)}
+
+    .side-card{
+      align-self:start;
+      border:1px solid rgba(255,255,255,.16);
+      background:rgba(255,255,255,.09);
+      border-radius:26px;
+      padding:22px;
+      backdrop-filter:blur(8px);
+    }
+    .side-card h2{
+      margin:0 0 14px;
+      font-size:.90rem;
+      text-transform:uppercase;
+      letter-spacing:.14em;
+      color:rgba(255,255,255,.82);
+    }
+    .profile-list{display:grid;gap:12px;font-size:.94rem;color:rgba(255,255,255,.96)}
+    .profile-list span{
+      display:block;
+      font-size:.74rem;
+      color:rgba(255,255,255,.66);
+      letter-spacing:.10em;
+      text-transform:uppercase;
+      margin-bottom:2px;
+    }
+    .profile-list a{
+      color:#fff;
+      text-decoration:underline;
+      text-decoration-color:rgba(255,255,255,.25);
+      text-underline-offset:4px;
+      word-break:break-word;
+    }
+
+    .metrics{
+      display:grid;
+      grid-template-columns:repeat(5,1fr);
+      gap:16px;
+      margin-top:20px;
+    }
+    .metric{
+      background:var(--paper);
+      border:1px solid var(--line);
+      border-radius:24px;
+      padding:20px 18px;
+      box-shadow:0 10px 34px rgba(15,45,74,.08);
+    }
+    .metric strong{
+      display:block;
+      font-size:1.85rem;
+      line-height:1;
+      color:var(--navy);
+      letter-spacing:-.05em;
+    }
+    .metric span{
+      display:block;
+      margin-top:8px;
+      color:var(--muted);
+      font-size:.90rem;
+    }
+
+    section{padding:48px 0}
+    .section-title{
+      display:flex;
+      justify-content:space-between;
+      align-items:flex-end;
+      gap:18px;
+      margin-bottom:20px;
+    }
+    .section-title h2{
+      margin:0;
+      color:var(--navy);
+      font-size:1.52rem;
+      letter-spacing:-.025em;
+    }
+    .section-title p{
+      max-width:670px;
+      margin:0;
+      color:var(--muted);
+      font-size:.96rem;
+    }
+    .grid-2{display:grid;grid-template-columns:.95fr 1.05fr;gap:20px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{
+      background:var(--paper);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      padding:24px;
+      box-shadow:0 12px 38px rgba(15,45,74,.08);
+    }
+    .card h3{margin:0 0 8px;font-size:1.08rem;color:var(--ink)}
+    .card p{margin:0;color:var(--muted);font-size:.96rem}
+    .muted{color:var(--muted)}
+
+    .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+    .chip{
+      border:1px solid #dce8f3;
+      background:var(--soft2);
+      color:var(--navy2);
+      border-radius:999px;
+      padding:8px 12px;
+      font-size:.86rem;
+      font-weight:600;
+    }
+
+    .timeline{display:grid;gap:16px}
+    .timeline-item{border-left:3px solid var(--gold);padding-left:16px}
+    .timeline-item strong{display:block;color:var(--ink)}
+    .timeline-item span{display:block;color:var(--muted);font-size:.92rem;margin-top:2px}
+    .timeline-item ul{margin:10px 0 0 18px;padding:0;color:var(--muted)}
+    .timeline-item li{margin-bottom:5px}
+
+    .pub{display:grid;gap:8px;padding:18px 0;border-bottom:1px solid var(--line)}
+    .pub:first-child{padding-top:0}
+    .pub:last-child{border-bottom:0;padding-bottom:0}
+    .pub .year{
+      font-size:.78rem;
+      color:var(--gold);
+      font-weight:800;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+    }
+    .pub strong{color:var(--ink);line-height:1.45}
+    .pub span{color:var(--muted);font-size:.92rem}
+
+    .badge{
+      display:inline-flex;
+      width:fit-content;
+      border-radius:999px;
+      padding:6px 10px;
+      font-size:.78rem;
+      font-weight:800;
+      margin-bottom:12px;
+      border:1px solid transparent;
+    }
+    .badge.green{background:#eef8ef;color:var(--green);border-color:#d4efd8}
+    .badge.amber{background:#fff8e9;color:var(--amber);border-color:#f0dfb4}
+    .badge.blue{background:#eff6ff;color:var(--navy2);border-color:#d9e9ff}
+
+    .tool-card{display:flex;flex-direction:column;min-height:245px}
+    .tool-card .actions{margin-top:auto;padding-top:18px;display:flex;flex-wrap:wrap;gap:10px}
+    .mini-link{
+      border:1px solid var(--line);
+      background:var(--soft2);
+      color:var(--navy2);
+      padding:9px 11px;
+      border-radius:12px;
+      font-size:.88rem;
+      font-weight:700;
+    }
+    .mini-link:hover{background:var(--soft);text-decoration:none}
+
+    .thesis-list{
+      display:grid;
+      gap:10px;
+      margin-top:14px;
+    }
+    .thesis{
+      padding:13px 14px;
+      border-radius:16px;
+      border:1px solid var(--line);
+      background:var(--soft2);
+      color:var(--muted);
+      font-size:.93rem;
+    }
+    .thesis strong{color:var(--ink)}
+
+    .download-card{
+      display:grid;
+      gap:12px;
+      align-content:start;
+    }
+    .download-card a{
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      padding:14px 15px;
+      border-radius:16px;
+      border:1px solid var(--line);
+      background:var(--soft2);
+      font-weight:700;
+      color:var(--navy2);
+    }
+    .download-card a:hover{text-decoration:none;background:var(--soft)}
+
+    .contact-box{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:stretch}
+
+    footer{
+      padding:38px 0 54px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+      font-size:.9rem;
+    }
+
+    @media (max-width:980px){
+      .hero-inner,.grid-2,.contact-box{grid-template-columns:1fr}
+      .metrics{grid-template-columns:repeat(2,1fr)}
+      .grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}
+      .navlinks{display:none}
+    }
+    @media (max-width:600px){
+      .hero{padding-top:28px}
+      .hero-inner{padding:34px 24px}
+      .metrics,.grid-3,.grid-4{grid-template-columns:1fr}
+      section{padding:34px 0}
+      .section-title{display:grid}
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <strong>Nelson Cala-Moreno, PhD</strong>
+        <span>Genetics · Biostatistics · Animal Science</span>
+      </div>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#sobre-mi">About</a>
+        <a href="#experiencia">Experience</a>
+        <a href="#investigacion">Research</a>
+        <a href="#publicaciones">Publications</a>
+        <a href="#tesis">Supervision</a>
+        <a href="#herramientas">Tools</a>
+        <a href="#docencia">Teaching</a>
+        <a href="#descargas">CV</a>
+        <a href="#contacto">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap">
+        <div class="hero-card">
+          <div class="hero-inner">
+            <div>
+              <div class="eyebrow">Academic Portfolio Website</div>
+              <h1>Genetics, biostatistics and academic tools for veterinary research.</h1>
+              <p class="subtitle">DVM · MSc · PhD · Universidad Nacional Autónoma de México</p>
+              <p class="lead">
+                Researcher and university lecturer with MSc and PhD training in genetics and biostatistics
+                applied to animal sciences. My work covers quantitative genetics, genomics, mixed models, GWAS,
+                experimental design and the development of academic tools for teaching and research.
+              </p>
+              <div class="hero-actions">
+                <a class="btn primary" href="#herramientas">Academic tools</a>
+                <a class="btn secondary" href="#publicaciones">Publications</a>
+                <a class="btn secondary" href="#descargas">Download CV</a>
+              </div>
+            </div>
+
+            <aside class="side-card">
+              <h2>Academic profiles</h2>
+              <div class="profile-list">
+                <div><span>Google Scholar</span><a href="https://scholar.google.com/citations?hl=en&amp;user=KZ0R9xgAAAAJ" target="_blank" rel="noopener noreferrer">Academic profile</a></div>
+                <div><span>ORCID</span><a href="https://orcid.org/0000-0002-9439-7007" target="_blank" rel="noopener noreferrer">0000-0002-9439-7007</a></div>
+                <div><span>CvLAC · Minciencias</span><a href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001091085" target="_blank" rel="noopener noreferrer">Colombian national CV</a></div>
+                <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/nelson-cala-moreno/" target="_blank" rel="noopener noreferrer">Professional profile</a></div>
+                <div><span>GitHub</span><a href="https://github.com/nelsoncala" target="_blank" rel="noopener noreferrer">Academic repositories</a></div>
+                <div><span>Main e-mail</span><a href="mailto:{{ cv.primary_email }}">{{ cv.primary_email }}</a></div>
+{% if cv.other_emails %}
+                <div><span>Other e-mails</span>{% for e in cv.other_emails %}<a href="mailto:{{ e }}">{{ e }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</div>
+{% endif %}
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <div class="metrics">
+          <div class="metric"><strong>{{ cv.metrics.citations }}</strong><span>Google Scholar citations</span></div>
+          <div class="metric"><strong>{{ cv.metrics.h_index }}</strong><span>h-index</span></div>
+          <div class="metric"><strong>{{ cv.metrics.peer_reviewed }}</strong><span>Peer-reviewed publications</span></div>
+          <div class="metric"><strong>{{ cv.metrics.theses_supervised }}</strong><span>Theses and dissertations supervised</span></div>
+          <div class="metric"><strong>{{ cv.metrics.projects_pi }}</strong><span>Projects as principal investigator</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>About me</h2>
+          <p>An academic profile built on connecting biological and genetic fundamentals with quantitative methods for veterinary research.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3>Professional profile</h3>
+            <p>
+              Doctor of Veterinary Medicine and PhD in Animal Production and Health Sciences from the Universidad
+              Nacional Autónoma de México (UNAM), with MSc and PhD training focused on genetics and biostatistics
+              applied to animal sciences.
+            </p>
+            <p style="margin-top:12px">
+              I have experience in university teaching, research and the supervision of academic work in genetics,
+              molecular biology, quantitative genetics, genomics, biostatistics, experimental design and research
+              methodology.
+            </p>
+            <p style="margin-top:12px">
+              My academic work integrates the teaching of biological and genetic fundamentals with quantitative
+              methodologies applied to veterinary research.
+            </p>
+            <p style="margin-top:12px">
+              <strong>Recognised peer evaluator by Minciencias</strong>, the Colombian Ministry of Science,
+              Technology and Innovation, with the Junior Researcher (IJ) classification.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Education</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <strong>PhD in Animal Production and Health Sciences</strong>
+                <span>Universidad Nacional Autónoma de México (UNAM), 2021</span>
+                <ul>
+                  <li>Research line: Animal Genetics and Biostatistics.</li>
+                  <li>CONACYT scholarship holder throughout the doctoral programme.</li>
+                  <li>Degree officially recognised in Colombia by the Ministry of National Education.</li>
+                </ul>
+              </div>
+              <div class="timeline-item">
+                <strong>MSc in Animal Production and Health Sciences</strong>
+                <span>Universidad Nacional Autónoma de México (UNAM), 2014</span>
+                <ul>
+                  <li>Research line: Animal Genetics and Biostatistics.</li>
+                  <li>CONACYT scholarship holder throughout the master's programme.</li>
+                  <li>Degree officially recognised in Colombia by the Ministry of National Education.</li>
+                </ul>
+              </div>
+              <div class="timeline-item">
+                <strong>Doctor of Veterinary Medicine (DVM)</strong>
+                <span>Universidad Cooperativa de Colombia, 2005</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="grid-4" style="margin-top:20px">
+          <article class="card"><h3>Genetics</h3><p>General, molecular and quantitative genetics applied to animal sciences.</p></article>
+          <article class="card"><h3>Biostatistics</h3><p>Experimental design, multivariate analysis, mixed models and complex biological data.</p></article>
+          <article class="card"><h3>Genomics</h3><p>GWAS, genomic selection and the interpretation of applied genomic information.</p></article>
+          <article class="card"><h3>Teaching</h3><p>Educational materials, tutoring, thesis supervision and web-based academic tools.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Academic and professional experience</h2>
+          <p>A career in university teaching, research, methodological consulting and applied genetics.</p>
+        </div>
+
+        <div class="card">
+          <div class="timeline">
+            <div class="timeline-item">
+              <strong>Founder and Scientific Director · Wisegenex</strong>
+              <span>June 2026 – Present · Colombia · Venture in formation</span>
+              <ul>
+                <li>Genetic improvement and data analysis consulting for the livestock sector.</li>
+                <li>Development of quantitative genetics tools for producers and technical advisers.</li>
+                <li>Scientific direction: methodological design, selection criteria and interpretation of genetic and genomic information for breeding decisions.</li>
+              </ul>
+              <div class="chips">
+                <span class="chip">Animal breeding</span>
+                <span class="chip">Quantitative genetics</span>
+                <span class="chip">Data analysis</span>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <strong>Full-Time Research Professor · Universidad Cooperativa de Colombia</strong>
+              <span>February 2022 – June 2026 · Bucaramanga, Colombia</span>
+              <ul>
+                <li>Undergraduate and graduate teaching in genetics, quantitative genetics, biostatistics, experimental design, research methodology and academic writing.</li>
+                <li>Supervision of undergraduate dissertations and master's theses in animal genetics, animal production, epidemiology and systematic reviews.</li>
+                <li>Design, management and delivery of research projects in genetics, genomics, sustainable production and animal health.</li>
+                <li>Publication of peer-reviewed articles, outreach articles and other research outputs.</li>
+                <li>Curriculum design and updating for undergraduate and graduate programmes.</li>
+              </ul>
+              <div class="chips">
+                <span class="chip">20+ theses supervised</span>
+                <span class="chip">Funded projects</span>
+                <span class="chip">Indexed publications</span>
+                <span class="chip">Graduate curriculum</span>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <strong>Adjunct Lecturer · Universidad Cooperativa de Colombia</strong>
+              <span>August 2021 – December 2022 · Bucaramanga, Colombia</span>
+              <ul>
+                <li>Teaching in quantitative genetics, animal breeding, experimental design and academic writing.</li>
+                <li>Planning, delivery and assessment of teaching and learning activities.</li>
+                <li>Design of activities aimed at critical thinking, research and problem solving.</li>
+                <li>Methodological and statistical support for master's students.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <strong>Teaching Assistant · UNAM / UAM Xochimilco</strong>
+              <span>2013 – 2019 · Mexico City, Mexico</span>
+              <ul>
+                <li>Teaching and tutoring in animal breeding, quantitative genetics and statistics.</li>
+                <li>Support for undergraduate, master's and doctoral courses.</li>
+                <li>Training in data analysis with SPSS and R.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <strong>Consultant in Quantitative Genetics, Biostatistics and Applied Research</strong>
+              <span>2018 – Present</span>
+              <ul>
+                <li>Methodological and statistical consulting for research projects in animal genetics, animal production and veterinary sciences.</li>
+                <li>Experimental design and data analysis using mixed models, multivariate analysis and advanced statistical tools.</li>
+                <li>Support for undergraduate, master's and doctoral theses.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <strong>Genetic Improvement Advisor · Biotecnología Genética S.A.</strong>
+              <span>December 2015 – May 2017 · Colombia</span>
+              <ul>
+                <li>Genetic evaluation of registered cattle populations using statistical and genomic tools.</li>
+                <li>Deterministic modelling of genomic selection strategies for Colombian Simmental cattle.</li>
+                <li>Interpretation of pedigree, production and genomic information for animal breeding programmes.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="investigacion">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Research</h2>
+          <p>Research lines and projects in animal genetics, applied genomics, tropical production systems, animal health and sustainable production.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="badge blue">Applied genomics</span>
+            <h3>Santandereana Creole goat</h3>
+            <p>Genome-wide association studies, heat stress adaptation, gastrointestinal parasitism and haematological and physiological variables.</p>
+          </article>
+          <article class="card">
+            <span class="badge green">Quantitative genetics</span>
+            <h3>Tenebrio molitor</h3>
+            <p>Estimation of genetic parameters, heritability, larval growth and applications for breeding programmes.</p>
+          </article>
+          <article class="card">
+            <span class="badge amber">In preparation</span>
+            <h3>Zophobas morio</h3>
+            <p>Genetic variability for production traits in insect species of zootechnical interest.</p>
+          </article>
+        </div>
+
+        <div class="card" style="margin-top:20px">
+          <h3>Selected projects</h3>
+          <div class="thesis-list">
+            <div class="thesis"><strong>Estimation of genetic parameters in Tenebrio molitor:</strong> mid-scale funded project in collaboration with UAM Xochimilco.</div>
+            <div class="thesis"><strong>GWAS in the Santandereana Creole goat:</strong> heat stress, gastrointestinal parasitism and adaptation under tropical conditions.</div>
+            <div class="thesis"><strong>Physiological, haematological and biochemical profile in native goats:</strong> association with gastrointestinal parasitism.</div>
+            <div class="thesis"><strong>GWAS in the Chino Santandereano breed:</strong> heat stress tolerance and haemoparasitism.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="publicaciones">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Selected publications</h2>
+          <p>Peer-reviewed scientific output and selected work in genetics, animal production and quantitative analysis.</p>
+        </div>
+
+        <article class="card">
+{% for p in cv.publications if p.web %}
+          <div class="pub">
+            <div class="year">{{ p.year }} · {{ p.venue_short }}</div>
+            <strong>{{ (p.web_title or p.title) | esc }}{% if not (p.web_title or p.title).endswith('.') %}.{% endif %}</strong>
+{% set link = pub_link(p) %}
+{% if p.web_note and link %}
+            <span><a href="{{ link }}" target="_blank" rel="noopener noreferrer">{{ p.web_note }}</a></span>
+{% elif p.web_note %}
+            <span>{{ p.web_note }}</span>
+{% elif p.doi %}
+            <span><a href="{{ link }}" target="_blank" rel="noopener noreferrer">DOI: {{ p.doi }}</a></span>
+{% endif %}
+          </div>
+{% endfor %}
+        </article>
+      </div>
+    </section>
+
+    <section id="tesis">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Thesis and dissertation supervision</h2>
+          <p>Supervision and mentoring of undergraduate dissertations and master's theses in genetics, animal production, systematic reviews, epidemiology and quantitative analysis.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3>Master's theses and selected work</h3>
+            <div class="thesis-list">
+              <div class="thesis"><strong>Clostridium butyricum</strong> as a probiotic for the control of Salmonella spp. in laying hens.</div>
+              <div class="thesis"><strong>Genetic parameters</strong> for larval weight and length in Tenebrio molitor.</div>
+              <div class="thesis"><strong>Biological, environmental and genetic factors</strong> associated with pregnancy rate in in vitro embryo transfer programmes in cattle.</div>
+              <div class="thesis"><strong>Association between gastrointestinal parasitism</strong> and haematological parameters in the Santandereana Creole goat.</div>
+              <div class="thesis"><strong>Health status modelling</strong> in the Santandereana Creole goat.</div>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Recurring supervision areas</h3>
+            <div class="chips">
+              <span class="chip">Animal genetics</span>
+              <span class="chip">Biostatistics</span>
+              <span class="chip">Systematic reviews</span>
+              <span class="chip">Meta-analysis</span>
+              <span class="chip">Creole goat</span>
+              <span class="chip">Tenebrio molitor</span>
+              <span class="chip">Epidemiology</span>
+              <span class="chip">Animal production</span>
+            </div>
+            <p style="margin-top:16px">
+              The complete list of supervised work is available in the extended academic CV.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="herramientas">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Academic tools</h2>
+          <p>Web applications, scripts and digital resources for teaching, statistical analysis, quantitative genetics and animal science.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card tool-card">
+            <span class="badge green">Published</span>
+            <h3>ANOVA &amp; Heritability Calculator</h3>
+            <p>Educational tool for analysis of variance, expected mean squares and heritability estimation.</p>
+            <div class="actions">
+              <a class="mini-link" href="https://github.com/nelsoncala/anova-heritability-calculator" target="_blank" rel="noopener noreferrer">Repository</a>
+              <a class="mini-link" href="https://nelsoncala.github.io/anova-heritability-calculator/" target="_blank" rel="noopener noreferrer">Open tool</a>
+            </div>
+          </article>
+
+          <article class="card tool-card">
+            <span class="badge green">Published</span>
+            <h3>Pedigree Matrix Builder</h3>
+            <p>Builds numerator relationship matrices from pedigree data for teaching and applying the animal model.</p>
+            <div class="actions">
+              <a class="mini-link" href="https://github.com/nelsoncala/pedigree_matrix_builder" target="_blank" rel="noopener noreferrer">Repository</a>
+              <a class="mini-link" href="https://nelsoncala.github.io/pedigree_matrix_builder/" target="_blank" rel="noopener noreferrer">Open tool</a>
+            </div>
+          </article>
+
+          <article class="card tool-card">
+            <span class="badge green">Published</span>
+            <h3>Allele Frequency Simulator</h3>
+            <p>Educational simulator for population and quantitative genetics, including selection, mutation, migration and genetic drift.</p>
+            <div class="actions">
+              <a class="mini-link" href="https://github.com/nelsoncala/alelic-frecuency-simulator" target="_blank" rel="noopener noreferrer">Repository</a>
+              <a class="mini-link" href="https://nelsoncala.github.io/alelic-frecuency-simulator/" target="_blank" rel="noopener noreferrer">Open tool</a>
+            </div>
+          </article>
+        </div>
+
+        <p style="text-align:center;margin-top:22px">
+          <a class="mini-link" href="https://nelsoncala.github.io/academic-tools/" target="_blank" rel="noopener noreferrer">Browse the full tool catalogue</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="docencia">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Teaching</h2>
+          <p>Teaching areas for undergraduate, graduate and methodological training in veterinary and animal sciences.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Genetic and molecular sciences</h3>
+            <div class="chips">
+              <span class="chip">General genetics</span>
+              <span class="chip">Molecular biology</span>
+              <span class="chip">Genomics</span>
+              <span class="chip">Quantitative genetics</span>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Quantitative methods</h3>
+            <div class="chips">
+              <span class="chip">Biostatistics</span>
+              <span class="chip">Experimental design</span>
+              <span class="chip">Mixed models</span>
+              <span class="chip">Multivariate analysis</span>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Research and academic writing</h3>
+            <div class="chips">
+              <span class="chip">Methodology</span>
+              <span class="chip">Systematic reviews</span>
+              <span class="chip">Meta-analysis</span>
+              <span class="chip">Scientific writing</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="descargas">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Downloads</h2>
+          <p>Academic documents for calls for applications, collaborations and institutional processes.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card download-card">
+            <h3>Extended academic CV</h3>
+            <p>Full version with education, publications, projects, supervised theses and professional experience.</p>
+            <a href="downloads/Cala-Moreno_CV_Extended_2026_EN.pdf" download><span>Download PDF (English)</span><span>→</span></a>
+          </article>
+          <article class="card download-card">
+            <h3>Executive CV</h3>
+            <p>Two-page summary for first academic or institutional contact.</p>
+            <a href="downloads/Cala-Moreno_CV_Executive_2026_EN.pdf" download><span>Download PDF (English)</span><span>→</span></a>
+          </article>
+          <article class="card download-card">
+            <h3>CV en español</h3>
+            <p>Spanish-language version of the extended academic CV.</p>
+            <a href="downloads/CV_Academico_Extendido_2026.pdf" download><span>Descargar PDF (Español)</span><span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="wrap">
+        <div class="contact-box">
+          <article class="card">
+            <h2>Contact</h2>
+            <p>For academic collaboration, methodological consulting, teaching tools or research projects.</p>
+            <div class="chips">
+{% for e in cv.emails %}
+              <a class="chip" href="mailto:{{ e.address }}">{{ e.address }}</a>
+{% endfor %}
+              <a class="chip" href="https://orcid.org/0000-0002-9439-7007" target="_blank" rel="noopener noreferrer">ORCID</a>
+              <a class="chip" href="https://scholar.google.com/citations?hl=en&amp;user=KZ0R9xgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+              <a class="chip" href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001091085" target="_blank" rel="noopener noreferrer">CvLAC · Minciencias</a>
+              <a class="chip" href="https://www.linkedin.com/in/nelson-cala-moreno/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h2>GitHub and tools</h2>
+            <p>Repositories of web applications, scripts and educational materials for genetics, biostatistics and animal science.</p>
+            <div class="chips">
+              <a class="chip" href="https://github.com/nelsoncala" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a class="chip" href="#herramientas">Academic tools</a>
+              <a class="chip" href="#publicaciones">Publications</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      © 2026 Nelson Cala-Moreno. Academic portfolio website hosted with GitHub Pages. Last updated: September 2026.
+    </div>
+  </footer>
+</body>
+</html>

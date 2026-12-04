@@ -1,0 +1,26 @@
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/OpenSans.ttf") format("truetype"); font-weight: 300 800; font-style: normal; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/OpenSans-Italic.ttf") format("truetype"); font-weight: 300 800; font-style: italic; }
+
+:root { --navy: #1b3557; --navy-2: #2b4c7a; --gold: #b8860b; --ink: #26303d; --muted: #5b6b80; --line: #cfd8e3; --soft: #eef3f8; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font-family: "CVSans", "Segoe UI", sans-serif; color: var(--ink); font-size: 9.6pt; line-height: 1.42; }
+a { color: var(--navy-2); text-decoration: none; }
+em { font-style: italic; }
+strong { font-weight: 700; color: var(--navy); }
+
+h2.sec { font-size: 10.5pt; letter-spacing: .12em; text-transform: uppercase; color: var(--navy); font-weight: 800;
+  margin: 15pt 0 7pt; padding-bottom: 3pt; border-bottom: 1.2pt solid var(--navy); break-after: avoid; }
+h3.sub { font-size: 9.6pt; color: var(--gold); margin: 9pt 0 4pt; font-weight: 700; break-after: avoid; }
+.item { margin: 0 0 8pt; break-inside: avoid; }
+.item-title { font-weight: 700; color: var(--navy); font-size: 9.8pt; }
+.item-meta { color: var(--gold); font-style: italic; font-size: 8.8pt; margin-bottom: 2pt; }
+ul { margin: 2pt 0 0; padding-left: 13pt; }
+li { margin: 1.5pt 0; }
+ol { margin: 0; padding-left: 16pt; }
+ol li { margin: 0 0 3.5pt; text-align: justify; break-inside: avoid; }
+p { margin: 0 0 6pt; text-align: justify; }
+.ach-title { font-size: 8pt; font-weight: 700; letter-spacing: .1em; color: var(--muted); margin: 5pt 0 1pt 6pt; text-transform: uppercase; }
+.cite li { text-align: left; }
+.cite a { overflow-wrap: anywhere; }
+.footer { margin-top: 18pt; text-align: center; color: var(--muted); font-size: 8pt; border-top: .6pt solid var(--line); padding-top: 5pt; }
