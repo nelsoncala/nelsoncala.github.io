@@ -1,5 +1,19 @@
-@font-face { font-family: "CVSans"; src: url("{{ fonts }}/OpenSans.ttf") format("truetype"); font-weight: 300 800; font-style: normal; }
-@font-face { font-family: "CVSans"; src: url("{{ fonts }}/OpenSans-Italic.ttf") format("truetype"); font-weight: 300 800; font-style: italic; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-ext-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-ext-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-ext-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-ext-600-italic.woff2") format("woff2"); font-weight: 600; font-style: italic; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-ext-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-ext-700-italic.woff2") format("woff2"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-ext-800-normal.woff2") format("woff2"); font-weight: 800; font-style: normal; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-ext-800-italic.woff2") format("woff2"); font-weight: 800; font-style: italic; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-600-italic.woff2") format("woff2"); font-weight: 600; font-style: italic; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-700-italic.woff2") format("woff2"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-style: normal; }
+@font-face { font-family: "CVSans"; src: url("{{ fonts }}/open-sans-latin-800-italic.woff2") format("woff2"); font-weight: 800; font-style: italic; }
 
 :root { --navy: #1b3557; --navy-2: #2b4c7a; --gold: #b8860b; --ink: #26303d; --muted: #5b6b80; --line: #cfd8e3; --soft: #eef3f8; }
 * { box-sizing: border-box; }
