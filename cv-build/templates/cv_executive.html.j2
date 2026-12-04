@@ -1,0 +1,97 @@
+{% set P = cv.profiles %}
+{% set X = cv.executive %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ cv.person.name }} — Executive CV</title>
+<style>
+{% include "_cv_style.css" %}
+@page { size: A4; margin: 10mm 12mm 9mm 12mm; }
+body { font-size: 8.9pt; line-height: 1.34; }
+h2.sec { margin: 10pt 0 5pt; }
+.footer { margin-top: 8pt; }
+.band { background: var(--navy); color: #fff; padding: 13pt 16pt 11pt; border-radius: 3pt; }
+.band h1 { margin: 0; font-size: 21pt; font-weight: 800; line-height: 1.1; }
+.band .deg { color: #e3b448; font-weight: 700; letter-spacing: .12em; font-size: 9.5pt; margin-top: 3pt; }
+.band .hl { color: rgba(255,255,255,.82); font-size: 9pt; margin-top: 1pt; }
+.band .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5pt 20pt; margin-top: 9pt; padding-top: 7pt; border-top: .6pt solid rgba(255,255,255,.35); font-size: 8.5pt; }
+.band a, .band span { color: #fff; }
+.metrics { display: grid; grid-template-columns: repeat(5, 1fr); gap: 7pt; }
+.metric { background: var(--soft); border-bottom: 2.4pt solid var(--gold); text-align: center; padding: 5pt 4pt 4pt; }
+.metric b { display: block; font-size: 16pt; color: var(--navy); line-height: 1.1; }
+.metric span { color: var(--muted); font-size: 7.8pt; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18pt; }
+.two .item { margin-bottom: 6pt; }
+.chips { display: flex; flex-wrap: wrap; gap: 4pt 5pt; }
+.chip { border: .7pt solid var(--line); background: var(--soft); border-radius: 9pt; padding: 1.5pt 7pt; font-size: 8.3pt; color: var(--navy); }
+.lines p { margin: 0 0 2.5pt; text-align: left; }
+.note { color: var(--muted); font-style: italic; font-size: 8.4pt; margin-top: 3pt; }
+</style>
+</head>
+<body>
+
+<div class="band">
+  <h1>{{ cv.person.name }}</h1>
+  <div class="deg">{{ cv.person.degrees.en | upper }}</div>
+  <div class="hl">{{ cv.person.headline.en }}</div>
+  <div class="contact">
+    <span>{{ cv.person.location }}</span><span>ORCID: {{ P.orcid }}</span>
+    <span>{{ cv.person.phone }}</span><span>Google Scholar: {{ P.scholar_user }}</span>
+    <a href="mailto:{{ cv.primary_email }}">{{ cv.primary_email }}</a><a href="https://{{ P.website }}">Web: {{ P.website }}</a>
+    <a href="https://www.linkedin.com/in/{{ P.linkedin }}">LinkedIn: {{ P.linkedin }}</a><span>CvLAC: scienti.minciencias.gov.co · {{ P.cvlac_cod_rh }}</span>
+  </div>
+</div>
+
+<h2 class="sec">Profile</h2>
+<p>{{ X.profile | md }}</p>
+
+<h2 class="sec">Academic Indicators</h2>
+<div class="metrics">
+  <div class="metric"><b>{{ cv.metrics.citations }}</b><span>Google Scholar citations</span></div>
+  <div class="metric"><b>{{ cv.metrics.h_index }}</b><span>h-index</span></div>
+  <div class="metric"><b>{{ cv.metrics.peer_reviewed }}</b><span>Peer-reviewed publications</span></div>
+  <div class="metric"><b>{{ cv.metrics.theses_supervised }}</b><span>Theses supervised</span></div>
+  <div class="metric"><b>{{ cv.metrics.projects_pi }}</b><span>Projects as PI</span></div>
+</div>
+
+<h2 class="sec">Education</h2>
+<div class="two">
+  {% for ed in cv.education %}
+  <div class="item">
+    <div class="item-title">{{ ed.short_degree }}</div>
+    <div class="item-meta">{{ ed.short_institution }} · {{ ed.year }}</div>
+    <div>{{ ed.short_note | md }}</div>
+  </div>
+  {% endfor %}
+  <div class="item">
+    <div class="item-title">Selected training</div>
+    <div>{{ cv.training_executive | md }}</div>
+  </div>
+</div>
+
+<h2 class="sec">Professional Experience</h2>
+{% for x in cv.experience if x.executive %}
+<div class="item">
+  <div class="item-title">{{ x.executive.title }}</div>
+  <div class="item-meta">{{ x.executive.meta }}</div>
+  <ul>{% for b in x.executive.bullets %}<li>{{ b | md }}</li>{% endfor %}</ul>
+</div>
+{% endfor %}
+
+<h2 class="sec">Selected Publications</h2>
+<ol class="cite">{% for p in cv.publications if p.executive %}<li>{{ cite(p, 'en') | md }}</li>{% endfor %}</ol>
+<div class="note">Full publication list, conference output and supervised theses available in the extended CV.</div>
+
+<h2 class="sec">Research Lines and Current Projects</h2>
+<ul>{% for r in X.research_lines %}<li>{{ r | md }}</li>{% endfor %}</ul>
+
+<h2 class="sec">Expertise</h2>
+<div class="chips">{% for c in X.expertise %}<span class="chip">{{ c }}</span>{% endfor %}</div>
+
+<h2 class="sec">Software · Languages · Peer Review</h2>
+<div class="lines">{% for l in X.extras %}<p>{{ l | md }}</p>{% endfor %}</div>
+
+<div class="footer">{{ cv.person.name }}, PhD · Executive CV · Updated {{ cv.meta.updated.en }} · {{ P.website }}</div>
+</body>
+</html>

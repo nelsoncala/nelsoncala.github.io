@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nelson Cala-Moreno, PhD. Quantitative genetics, biostatistics, genomics, GWAS, university teaching and academic tools for veterinary research." />
+  <title>Nelson Cala-Moreno, PhD | Genetics, Biostatistics and Animal Science</title>
+
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --paper: #ffffff;
+      --ink: #132033;
+      --muted: #5f6f82;
+      --line: #d9e3ef;
+      --navy: #0f2d4a;
+      --navy2: #173d63;
+      --accent: #9a742e;
+      --soft: #eef4fa;
+      --soft2: #f8fafc;
+      --shadow: 0 20px 50px rgba(15, 45, 74, 0.12);
+      --max: 1180px;
+      --radius: 28px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 0%, rgba(23, 61, 99, 0.08), transparent 30%),
+        radial-gradient(circle at 95% 8%, rgba(154, 116, 46, 0.08), transparent 22%),
+        var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--navy2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.90);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(217, 227, 239, 0.85);
+    }
+
+    .nav {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .brand { display: grid; gap: 2px; }
+    .brand strong { font-size: 1rem; letter-spacing: -0.02em; }
+    .brand span {
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+    }
+
+    .navlinks {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+      flex-wrap: wrap;
+      font-size: 0.92rem;
+    }
+
+    .navlinks a { color: var(--ink); opacity: 0.86; }
+    .navlinks a:hover { color: var(--navy2); opacity: 1; text-decoration: none; }
+
+    .hero { padding: 56px 0 26px; }
+
+    .hero-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 36px;
+      background: linear-gradient(135deg, rgba(15, 45, 74, 0.98), rgba(23, 61, 99, 0.96));
+      color: white;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 84% 16%, rgba(255,255,255,0.16), transparent 20%),
+        linear-gradient(90deg, rgba(255,255,255,0.06), transparent 24%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.55fr 0.85fr;
+      gap: 30px;
+      padding: 48px 40px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      width: fit-content;
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(255,255,255,0.08);
+      color: rgba(255,255,255,0.88);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(2.35rem, 5vw, 4.2rem);
+      line-height: 1.02;
+      letter-spacing: -0.055em;
+    }
+
+    .subtitle {
+      margin: 0 0 22px;
+      font-size: 1.14rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.93);
+    }
+
+    .lead {
+      margin: 0;
+      max-width: 780px;
+      color: rgba(255,255,255,0.90);
+      font-size: 1.02rem;
+    }
+
+    .hero-actions {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 16px;
+      border-radius: 16px;
+      font-weight: 650;
+      font-size: 0.94rem;
+      border: 1px solid transparent;
+      transition: 0.16s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); text-decoration: none; }
+    .btn.primary { background: white; color: var(--navy); }
+    .btn.secondary {
+      background: rgba(255,255,255,0.10);
+      color: white;
+      border-color: rgba(255,255,255,0.18);
+    }
+
+    .profile-card {
+      align-self: start;
+      border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(255,255,255,0.09);
+      border-radius: 26px;
+      padding: 22px;
+      backdrop-filter: blur(8px);
+    }
+.profile-photo{
+    width:220px;
+    height:220px;
+
+    object-fit:cover;
+
+    display:block;
+
+    margin:0 auto 20px auto;
+
+    border-radius:50%;
+
+    border:4px solid rgba(255,255,255,.15);
+
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+.profile-card h2{
+    text-align:center;
+    color:white;
+}
+
+.profile-links{
+    margin-top:18px;
+    display:grid;
+    gap:10px;
+}
+
+.profile-links a{
+    text-align:center;
+    padding:10px;
+    border-radius:12px;
+    background:rgba(255,255,255,.08);
+    color:white;
+    text-decoration:none;
+    border:1px solid rgba(255,255,255,.15);
+}
+
+.profile-links a:hover{
+    background:rgba(255,255,255,.15);
+}
+    .profile-card h2 {
+      margin: 0 0 12px;
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: rgba(255,255,255,0.82);
+    }
+
+    .profile-list {
+      display: grid;
+      gap: 12px;
+      font-size: 0.94rem;
+      color: rgba(255,255,255,0.96);
+    }
+
+    .profile-list span {
+      display: block;
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.66);
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+
+    .profile-list a {
+      color: white;
+      text-decoration: underline;
+      text-decoration-color: rgba(255,255,255,0.25);
+      text-underline-offset: 4px;
+      word-break: break-word;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .metric {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 20px 18px;
+      box-shadow: 0 10px 35px rgba(15,45,74,0.08);
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 1.9rem;
+      line-height: 1;
+      color: var(--navy);
+      letter-spacing: -0.05em;
+    }
+
+    .metric span {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    section { padding: 46px 0; }
+
+    .section-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 18px;
+      margin-bottom: 20px;
+    }
+
+    .section-title h2 {
+      margin: 0;
+      color: var(--navy);
+      font-size: 1.45rem;
+      letter-spacing: -0.02em;
+    }
+
+    .section-title p {
+      max-width: 640px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: 0 12px 38px rgba(15,45,74,0.08);
+    }
+
+    .card h3 { margin: 0 0 8px; font-size: 1.07rem; color: var(--ink); }
+    .card p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 16px; }
+
+    .chip {
+      border: 1px solid #dce8f3;
+      background: var(--soft2);
+      color: var(--navy2);
+      border-radius: 999px;
+      padding: 8px 12px;
+      font-size: 0.86rem;
+      font-weight: 550;
+    }
+
+    .quick-card a,
+    .download-card a {
+      display: inline-flex;
+      margin-top: 14px;
+      border: 1px solid var(--line);
+      background: var(--soft2);
+      color: var(--navy2);
+      padding: 9px 11px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 650;
+    }
+
+    .quick-card a:hover,
+    .download-card a:hover {
+      background: var(--soft);
+      text-decoration: none;
+    }
+
+    .tool-card {
+      display: flex;
+      flex-direction: column;
+      min-height: 230px;
+    }
+
+    .tool-card .status {
+      width: fit-content;
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: #eef8ef;
+      color: #23663a;
+      border: 1px solid #d4efd8;
+      margin-bottom: 14px;
+    }
+
+    .tool-card .status.pending {
+      background: #fff8e9;
+      color: #7a5a18;
+      border-color: #f0dfb4;
+    }
+
+    .tool-card .actions {
+      margin-top: auto;
+      padding-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .mini-link {
+      border: 1px solid var(--line);
+      background: var(--soft2);
+      color: var(--navy2);
+      padding: 9px 11px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 650;
+    }
+
+    .mini-link:hover { background: var(--soft); text-decoration: none; }
+
+    .download-card {
+      display: flex;
+      flex-direction: column;
+      min-height: 230px;
+    }
+
+    .download-card a {
+      margin-top: auto;
+      width: fit-content;
+    }
+
+    .contact-box {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    footer {
+      padding: 38px 0 54px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 920px) {
+      .hero-inner, .contact-box { grid-template-columns: 1fr; }
+      .metrics, .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .navlinks { display: none; }
+    }
+
+    @media (max-width: 560px) {
+      .hero { padding-top: 28px; }
+      .hero-inner { padding: 34px 24px; }
+      .metrics, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+      section { padding: 34px 0; }
+      .section-title { display: grid; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <strong>Nelson Cala-Moreno, PhD</strong>
+        <span>Genetics · Biostatistics · Animal Science</span>
+      </div>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="portfolio.html">Portfolio</a>
+        <a href="#herramientas">Tools</a>
+        <a href="#descargas">CV</a>
+        <a href="#contacto">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-card">
+          <div class="hero-inner">
+            <div>
+              <div class="eyebrow">Academic profile &amp; research tools</div>
+              <h1>Genetics, biostatistics and academic tools for veterinary research.</h1>
+              <p class="subtitle">DVM · MSc · PhD · Universidad Nacional Autónoma de México</p>
+              <p class="lead">
+                Researcher and university lecturer with MSc and PhD training in genetics and biostatistics
+                applied to animal sciences. My work covers quantitative genetics, genomics, mixed models,
+                GWAS, experimental design and the development of academic tools for teaching and research.
+              </p>
+              <div class="hero-actions">
+                <a class="btn primary" href="portfolio.html">View full portfolio</a>
+                <a class="btn secondary" href="#herramientas">Academic tools</a>
+                <a class="btn secondary" href="#descargas">Download CV</a>
+                <a class="btn secondary" href="#contacto">Contact</a>
+              </div>
+            </div>
+
+            <aside class="profile-card">
+
+  <img
+      src="images/profile.jpg"
+      alt="Nelson Cala-Moreno"
+      class="profile-photo"
+  >
+
+  <h2>Nelson Cala-Moreno, PhD</h2>
+
+  <p style="color:white;text-align:center;margin-top:10px;">
+    Doctor of Veterinary Medicine<br>
+    MSc · PhD UNAM
+  </p>
+
+  <p style="color:rgba(255,255,255,.80);text-align:center;margin-top:9px;font-size:.82rem;line-height:1.45;">
+    Recognised Peer Evaluator · Minciencias<br>
+    Junior Researcher (IJ)
+  </p>
+
+  <div class="profile-links">
+
+    <a href="https://orcid.org/0000-0002-9439-7007" target="_blank" rel="noopener noreferrer">
+      ORCID
+    </a>
+
+    <a href="https://scholar.google.com/citations?hl=en&amp;user=KZ0R9xgAAAAJ" target="_blank" rel="noopener noreferrer">
+      Google Scholar
+    </a>
+
+    <a href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001091085" target="_blank" rel="noopener noreferrer">
+      CvLAC · Minciencias
+    </a>
+
+    <a href="https://www.linkedin.com/in/nelson-cala-moreno/" target="_blank" rel="noopener noreferrer">
+      LinkedIn
+    </a>
+
+    <a href="https://github.com/nelsoncala" target="_blank" rel="noopener noreferrer">
+      GitHub
+    </a>
+
+    <a href="downloads/Cala-Moreno_CV_Extended_2026_EN.pdf" download>
+      CV PDF
+    </a>
+
+  </div>
+
+</aside>
+          </div>
+        </div>
+
+        <div class="metrics">
+          <div class="metric"><strong>{{ cv.metrics.citations }}</strong><span>Google Scholar citations</span></div>
+          <div class="metric"><strong>{{ cv.metrics.h_index }}</strong><span>h-index</span></div>
+          <div class="metric"><strong>{{ cv.metrics.peer_reviewed }}</strong><span>Peer-reviewed publications</span></div>
+          <div class="metric"><strong>{{ cv.metrics.theses_supervised }}</strong><span>Theses and dissertations supervised</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="accesos">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Quick access</h2>
+          <p>Direct entry to the main areas of this academic website.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card quick-card">
+            <h3>Publications</h3>
+            <p>Peer-reviewed articles, academic output and selected work.</p>
+            <a href="portfolio.html#publicaciones">View publications</a>
+          </article>
+
+          <article class="card quick-card">
+            <h3>Research</h3>
+            <p>Projects in genetics, genomics, sustainable production and animal health.</p>
+            <a href="portfolio.html#investigacion">View research</a>
+          </article>
+
+          <article class="card quick-card">
+            <h3>Tools</h3>
+            <p>Web applications, scripts and resources for teaching and research.</p>
+            <a href="#herramientas">View tools</a>
+          </article>
+
+          <article class="card quick-card">
+            <h3>Curriculum Vitae</h3>
+            <p>Downloadable versions of the extended and executive CV.</p>
+            <a href="#descargas">Download CV</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="herramientas">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Academic tools</h2>
+          <p>Web applications and digital resources for teaching, statistical analysis and quantitative genetics.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card tool-card">
+            <div class="status">Published</div>
+            <h3>ANOVA &amp; Heritability Calculator</h3>
+            <p>Educational tool for analysis of variance, expected mean squares and heritability estimation.</p>
+            <div class="actions">
+              <a class="mini-link" href="https://github.com/nelsoncala/anova-heritability-calculator" target="_blank" rel="noopener noreferrer">Repository</a>
+              <a class="mini-link" href="https://nelsoncala.github.io/anova-heritability-calculator/" target="_blank" rel="noopener noreferrer">Open tool</a>
+            </div>
+          </article>
+
+          <article class="card tool-card">
+            <div class="status">Published</div>
+            <h3>Pedigree Matrix Builder</h3>
+            <p>Builds numerator relationship matrices from pedigree data for teaching and applying the animal model.</p>
+            <div class="actions">
+              <a class="mini-link" href="https://github.com/nelsoncala/pedigree_matrix_builder" target="_blank" rel="noopener noreferrer">Repository</a>
+              <a class="mini-link" href="https://nelsoncala.github.io/pedigree_matrix_builder/" target="_blank" rel="noopener noreferrer">Open tool</a>
+            </div>
+          </article>
+
+          <article class="card tool-card">
+            <div class="status">Published</div>
+            <h3>Allele Frequency Simulator</h3>
+            <p>Educational simulator for population and quantitative genetics, including selection, mutation, migration and genetic drift.</p>
+            <div class="actions">
+              <a class="mini-link" href="https://github.com/nelsoncala/alelic-frecuency-simulator" target="_blank" rel="noopener noreferrer">Repository</a>
+              <a class="mini-link" href="https://nelsoncala.github.io/alelic-frecuency-simulator/" target="_blank" rel="noopener noreferrer">Open tool</a>
+            </div>
+          </article>
+        </div>
+
+        <p style="text-align:center;margin-top:22px">
+          <a class="mini-link" href="https://nelsoncala.github.io/academic-tools/" target="_blank" rel="noopener noreferrer">Browse the full tool catalogue</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="descargas">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Downloads</h2>
+          <p>Available versions of the curriculum vitae and access to the full academic portfolio.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card download-card">
+            <h3>Extended academic CV</h3>
+            <p>
+              Full version with academic background, professional experience, publications, research
+              projects, thesis supervision and scientific output.
+            </p>
+            <a href="downloads/Cala-Moreno_CV_Extended_2026_EN.pdf" download>Download PDF (English)</a>
+          </article>
+
+          <article class="card download-card">
+            <h3>Executive CV</h3>
+            <p>
+              Two-page summary for calls for applications, interviews, first academic contact
+              and selection processes.
+            </p>
+            <a href="downloads/Cala-Moreno_CV_Executive_2026_EN.pdf" download>Download PDF (English)</a>
+          </article>
+
+          <article class="card download-card">
+            <h3>CV en español</h3>
+            <p>
+              Spanish-language version of the extended academic CV, for institutional processes
+              in Colombia and Latin America.
+            </p>
+            <a href="downloads/CV_Academico_Extendido_2026.pdf" download>Descargar PDF (Español)</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="wrap">
+        <div class="contact-box">
+          <article class="card">
+            <h2>Contact</h2>
+            <p>
+              For academic collaboration, methodological consulting, teaching tools or research projects.
+            </p>
+            <div class="chips">
+{% for e in cv.emails %}
+              <a class="chip" href="mailto:{{ e.address }}">{{ e.address }}</a>
+{% endfor %}
+              <a class="chip" href="https://orcid.org/0000-0002-9439-7007" target="_blank" rel="noopener noreferrer">ORCID</a>
+              <a class="chip" href="https://scholar.google.com/citations?hl=en&amp;user=KZ0R9xgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+              <a class="chip" href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001091085" target="_blank" rel="noopener noreferrer">CvLAC · Minciencias</a>
+              <a class="chip" href="https://www.linkedin.com/in/nelson-cala-moreno/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h2>GitHub portfolio</h2>
+            <p>
+              Repositories of academic tools, web applications, scripts and educational materials for genetics, biostatistics and animal science.
+            </p>
+            <div class="chips">
+              <a class="chip" href="https://github.com/nelsoncala" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a class="chip" href="#herramientas">Tools</a>
+              <a class="chip" href="portfolio.html">Full portfolio</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      © 2026 Nelson Cala-Moreno. Academic website hosted with GitHub Pages. Last updated: September 2026.
+    </div>
+  </footer>
+</body>
+</html>

@@ -8,3 +8,5 @@ Downloadable files linked from the website.
 
 When replacing a file, keep the same filename or update the `href` in both
 `index.html` and `portfolio.html` — otherwise the download buttons break.
+
+These PDFs are generated automatically from `cv.json` (see the main README). Do not replace them by hand.

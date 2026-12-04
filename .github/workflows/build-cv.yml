@@ -1,0 +1,48 @@
+name: Generar CV
+
+# Cada vez que cambia cv.json (o las plantillas) en main, se regeneran
+# index.html, portfolio.html y los 3 PDFs de downloads/, y se guardan en el repo.
+on:
+  push:
+    branches: [main]
+    paths:
+      - cv.json
+      - cv-build/**
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-cv
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: |
+          pip install -r cv-build/requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Generar páginas y PDFs
+        run: python cv-build/build.py
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html portfolio.html downloads/*.pdf
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Regenerar CV desde cv.json"
+            git push
+          fi
